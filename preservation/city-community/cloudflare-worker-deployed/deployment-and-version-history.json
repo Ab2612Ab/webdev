@@ -1,0 +1,4085 @@
+{
+  "archived_at": "2026-12-15",
+  "worker": "city-community-assistant",
+  "deployments": {
+    "page1": {
+      "result": {
+        "deployments": [
+          {
+            "id": "cb52f1e7-518f-4d02-8507-9ad2cf685d63",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "592e0670-00c0-4ead-84db-f26f3fb728ec",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-14T22:03:33.322882Z"
+          },
+          {
+            "id": "5dec6ad0-3b2a-4734-b94b-cc87cb4b9e9d",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version bf7e6d39",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "bf7e6d39-3a06-4577-af39-253b2e6874c3",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-11T04:02:23.381608Z"
+          },
+          {
+            "id": "5c6788d6-e8e0-4aeb-a7ef-98898034cb85",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deploy AI Gateway route integration for CITY COMMUNITY",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "8ca2e9ba-d727-434a-b775-6a543e33de9e",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T23:21:34.36651Z"
+          },
+          {
+            "id": "70643284-c5d5-410e-97ae-2269c2f38041",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 4dcadd40",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "4dcadd40-de74-4c39-b0d6-de5d65ef9d7a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T13:18:23.079674Z"
+          },
+          {
+            "id": "7a6d9247-0be0-4edd-bf73-69b73d014b97",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 6f58afe4",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "6f58afe4-75aa-4b14-854d-5be7dc45b581",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T13:10:43.100689Z"
+          },
+          {
+            "id": "99fde8ad-64d4-4823-bd7b-f375245e2499",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "f5441fe5-fe47-49be-929a-431488cde683",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T08:13:36.176056Z"
+          },
+          {
+            "id": "faa9a509-1c94-4511-9758-9d86a3350859",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "9bf9e825-cb04-4c5a-b210-cdc8d0581a83",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T08:11:08.384301Z"
+          },
+          {
+            "id": "7ceccfae-80d9-4a9c-962f-c29a39e90bd8",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "6be41473-2461-471f-8599-7c47552f0ea3",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T08:08:49.6897Z"
+          },
+          {
+            "id": "0167cb10-7916-4d0c-9253-1c87354e2e54",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Add atomic Durable Object lease locks with fenc...",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "94d96418-ca92-4d54-bf82-c9d44acf8486",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T08:05:18.783488Z"
+          },
+          {
+            "id": "dee72ad3-51e7-4650-b55c-6531edaa6e08",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Apply five-per-day prospect cap across every 15-minute incremental and daily scan",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "bec7b01d-470f-4847-9fc8-8128464e8537",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T07:33:30.347437Z"
+          },
+          {
+            "id": "9a68fda7-04e7-43f2-8600-3611dddc79bf",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Run notification recovery once at daily scan overlap; keep 15-minute incremental discovery",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "925f3ac9-be5e-48a6-9169-1fb8d3de4821",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T07:33:00.998001Z"
+          },
+          {
+            "id": "6d3f79a4-f681-4c09-b372-810f45ac693b",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Ensure daily scheduled scan runs at 10:30 Lagos even if an earlier manual scan occurred",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "d6e760ca-7e66-45f2-99e8-638c07b41e35",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T07:32:45.764924Z"
+          },
+          {
+            "id": "ac9f96ae-dc50-4e6f-9eca-b3d999226d7c",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deploy final CITY COMMUNITY incremental scan and Telegram mock-test implementation; remove one-time route",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "df5475b0-3565-4da7-a5a3-3a701a21a3a5",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T07:32:02.189108Z"
+          },
+          {
+            "id": "2ac85c37-a1ad-4d7e-a123-498300271624",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Temporary controlled test invocation; remove immediately after use",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "66e58c1e-ab9f-432e-ab43-253cf4323f3a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T07:31:35.047339Z"
+          },
+          {
+            "id": "eaedb281-2764-449c-9691-aa50b15038d1",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deploy incremental 15-minute discovery and authenticated mock Telegram test harness",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "e9a5c53f-a40c-45f4-af6c-b4cc95d0e87f",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T07:30:43.541059Z"
+          },
+          {
+            "id": "e021692c-001c-46e3-a64d-7245dce9f679",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deploy isolated 15-minute Telegram delivery recovery; keep prospect scan daily",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "38d2977a-1592-4e1b-916c-c0ef06b363a4",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T07:18:35.713869Z"
+          },
+          {
+            "id": "f9552dd2-9483-424f-a9ba-ea9a912a6560",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deploy Telegram delivery tracking, verified decision-maker intelligence, official contact verification, and qualification scoring",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "a3a7a546-9e82-469a-945a-305725890b35",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T02:17:58.652313Z"
+          },
+          {
+            "id": "b78f86fd-71a8-4bad-a028-615ed6f6a061",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Improve prospect candidate recall and report raw search/filter counts",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "a074a913-0025-480c-adc8-959b8970470a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T02:10:18.262458Z"
+          },
+          {
+            "id": "b610fa28-c4ed-4972-a4b3-3c22747945a0",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Improve prospect candidate recall; preserve strict Gemini and source verification",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "0516b932-2068-4b65-a592-a077abfc1f57",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T02:10:01.578916Z"
+          },
+          {
+            "id": "e31f2bdc-cbf6-4c14-a8d2-bb7611e38802",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "109186f1-e334-41d4-8a92-9e075b23c4f5",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T01:50:47.462632Z"
+          },
+          {
+            "id": "3d921c73-87d1-4015-947a-9902fdcf923a",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Fix daily prospect scanner query rotation",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "e6c2f2b9-e3c3-487a-9579-efcae121ade8",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T01:42:35.961238Z"
+          },
+          {
+            "id": "d00649e3-e0a0-4daf-befe-cbb04834f6f9",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Repair CITY COMMUNITY prospect scanner and regi...",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "48f10603-aff0-4745-9ff0-f863a8666f6a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T01:41:57.568295Z"
+          },
+          {
+            "id": "8a33f525-d3ff-4797-b359-f1f4519106ad",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "8a7f0144-f37f-404e-8671-246bb36d6f8e",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-09T00:38:51.67795Z"
+          },
+          {
+            "id": "540afd97-caa6-41ea-b0be-c83b23c24dbe",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "7fc6dd0d-4648-4460-9edc-b4c4ab21e385",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T16:21:08.464026Z"
+          },
+          {
+            "id": "9959cde8-d25f-49a4-93c7-57053dd82701",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "381f2ecf-09a1-47ee-a488-62fb6ad9a172",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T16:20:29.053422Z"
+          },
+          {
+            "id": "7c6b0475-1d34-4d2d-810f-87f6adf7d5d7",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "ff39422c-eaa0-4f46-834b-0f6aa1e59a2e",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T16:16:34.334595Z"
+          },
+          {
+            "id": "946733a4-597b-429e-89d9-1f5b23e8b93d",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "4e192bb1-6a38-4714-9cfb-dfcf7b70b99a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T16:01:32.698392Z"
+          },
+          {
+            "id": "5a9bf018-1b18-43c7-81a4-046b30bd0ea1",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "ad8adf78-c96d-4675-b4d5-ab9b0db100da",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T15:58:18.891966Z"
+          },
+          {
+            "id": "4ed6ffb4-e423-4bda-bc40-40ef743c9b32",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "400a14ae-e17c-4cd1-9d79-4ea9b0714482",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T15:47:49.1447Z"
+          },
+          {
+            "id": "b1728bd7-34c5-47c1-a22f-5d147476cb0e",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "eebfc9b6-a912-4e70-ab28-5429b85466e7",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T15:46:58.124188Z"
+          },
+          {
+            "id": "c5928fd2-69af-4a70-b6af-499eb24a5a76",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "5df0a313-7749-4324-9ec7-f5fc2502b03a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T15:36:16.189085Z"
+          },
+          {
+            "id": "eb3768ac-225b-412b-948e-ca8fe0dc0b14",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "26bf27c8-c124-4356-9b82-11242d690e58",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T15:35:56.064802Z"
+          },
+          {
+            "id": "f188883c-fef9-4498-a595-4a2293c1ca2c",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "a5f0d1bd-c941-4a1f-83a4-edc00d135740",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T15:35:00.741581Z"
+          },
+          {
+            "id": "558b6aa0-5582-4d69-899d-211779633877",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "ada7c784-df46-4037-b055-9a75c2cd6924",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T15:18:20.904256Z"
+          },
+          {
+            "id": "194446f4-73e6-4e4b-99e8-2fde661b5d79",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "3da98e05-b0e1-4b89-ae14-e52506ee0db3",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T15:18:00.842673Z"
+          },
+          {
+            "id": "2caff987-fbde-4e56-81a7-242722e485ef",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "8689e88a-1aa8-4f83-a386-7c261acb53bf",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T15:11:40.250069Z"
+          },
+          {
+            "id": "3fb02a2d-b90f-49fa-92d1-f25c4c212a4b",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "8d21b8ba-ba71-47d7-b130-2b7e64bcd6aa",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T15:02:45.789799Z"
+          },
+          {
+            "id": "07a304a8-bcbe-4732-b0cf-98ebaf32a575",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "f3c8f417-1697-4779-a469-7811950703fe",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T14:55:31.918688Z"
+          },
+          {
+            "id": "08d9e3fe-7cf7-493d-8ed4-946a977b4e85",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "9a270ee0-6e04-4970-b4fa-c9c04148803d",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T14:44:28.474138Z"
+          },
+          {
+            "id": "bf52373e-ed87-4e54-9bea-963e3794e1aa",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "4cdeaa77-fe53-4686-88b4-acd20ca4cb00",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T14:32:54.007659Z"
+          },
+          {
+            "id": "d1a7c1ce-bb2c-415c-a855-b276a9f661de",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "c664fde1-c306-4de5-aca0-8e0109494abd",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T14:29:21.25671Z"
+          },
+          {
+            "id": "fe5ed6b9-89b6-468c-9e52-81782526b6ee",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "42c79941-f862-4d3b-8b0d-c36ba0a6366c",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T14:05:22.04878Z"
+          },
+          {
+            "id": "149d9300-91c2-41ba-adb9-47994e49e1b0",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "8ae9c231-2a90-4c59-b69c-c235e845bb81",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T14:03:23.566457Z"
+          },
+          {
+            "id": "9bd99f51-e52e-4438-8d74-d3078e29ae6d",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "a3becbea-5e20-4cb7-826e-b0969ccf3358",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T14:03:06.954222Z"
+          },
+          {
+            "id": "625a29bc-c9f7-4f0b-8f61-c7af8bb93745",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "f62c88cc-4ce5-4ffb-90b1-044112cf5c9a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T14:00:33.446028Z"
+          },
+          {
+            "id": "ac950c82-9fdc-4534-afe7-cb9dd6f78e22",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "d5c606b9-bc67-4186-8307-372c197956bc",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T11:34:15.867254Z"
+          },
+          {
+            "id": "9e9f785d-19c6-4561-8467-48dfb1d80a09",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "7e580f93-7d69-426d-9af6-649ba4fa9c0d",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T11:30:36.523565Z"
+          },
+          {
+            "id": "32c939d4-e27b-4b0f-8125-fd973d98f2e6",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "d474705c-83fb-4af7-9477-d4760d57c05c",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T11:25:36.578527Z"
+          },
+          {
+            "id": "79fdd8ed-159c-4dc7-a754-cb613e2ca1fc",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "a366a521-b483-4893-a2c4-383873cf7841",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T11:23:26.731924Z"
+          },
+          {
+            "id": "41eaa932-7360-45b6-9a4d-60de0f9fc997",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "d466e30b-a3b5-4124-a0f6-da246c442765",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T11:16:20.922563Z"
+          },
+          {
+            "id": "248fd260-a99f-40ba-a16e-8bb0cba504e8",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "a2a4dc2f-de78-44d9-ac3f-cae87e04d39a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T11:03:53.959575Z"
+          },
+          {
+            "id": "ba4c157c-e6d1-43d9-94bc-76863be25d3f",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "4dd10907-c826-444b-b13a-6596f1f47043",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T11:03:23.931741Z"
+          },
+          {
+            "id": "592367d6-0006-4102-bc13-165dc2c36d1d",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "fc46b2c4-7fe7-44ca-af60-d35d653df6a8",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T10:07:39.742605Z"
+          },
+          {
+            "id": "89dbaed9-76f9-4bb7-83e3-e1b24a147311",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "f9cc2810-f881-4b7c-b525-e534e96a65cc",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T09:04:12.654316Z"
+          },
+          {
+            "id": "68940893-ea04-46b5-9af6-4574ab8b7791",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "f13f21e1-9555-47f7-9b31-12342410bd4e",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T09:04:11.913206Z"
+          },
+          {
+            "id": "91d0327c-88a6-4f7b-a9ad-c729507dd0f1",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "af6735f0-80f6-48b6-bdf9-1c07f77280db",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T08:44:53.915515Z"
+          },
+          {
+            "id": "8c8d0da7-b90f-42eb-ba71-eed2dcab7f4a",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "028c39f7-7e90-4c21-8c2c-289bd2b43b9d",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T08:39:56.467665Z"
+          },
+          {
+            "id": "ac2736df-c838-4c58-9b7e-29506b0a058d",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "7f08aed4-42fe-450e-b3bd-f03533de5d2a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T08:39:08.274128Z"
+          },
+          {
+            "id": "4ce0f2e5-55df-4ee4-add3-580a525d1fc8",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Correct CITY COMMUNITY assistant identity and community purpose",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "61711bc9-d1a9-4b23-9bdb-83dbbf5b852e",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T06:44:07.628716Z"
+          },
+          {
+            "id": "e0d1b88a-2cb1-4d7e-b447-7d5726f0f6be",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "61711bc9-d1a9-4b23-9bdb-83dbbf5b852e",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T06:44:07.045328Z"
+          },
+          {
+            "id": "2f0b5c2d-eae7-43fa-bf4c-f4350428df3d",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Update Gemini model to gemini-3.5-flash-lite for chat and prospect screening",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "645a681b-e2c7-48e6-a8a3-84019cfa403f",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T06:41:39.379343Z"
+          },
+          {
+            "id": "551589b2-2430-4148-a1d7-2e31602a2ea5",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "645a681b-e2c7-48e6-a8a3-84019cfa403f",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T06:41:38.69877Z"
+          },
+          {
+            "id": "b36dc66b-df06-4ade-9fda-c67817eee5c3",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Fix Gemini secret binding to match existing GEMINI_API_KEYY secret",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "03333961-859d-44c6-a63a-e8caf75f2819",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T06:38:02.373868Z"
+          },
+          {
+            "id": "c5b059f3-f792-47f8-be15-38e9d96d21e4",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "03333961-859d-44c6-a63a-e8caf75f2819",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T06:38:01.269565Z"
+          },
+          {
+            "id": "8a9bb4bb-88ba-4bdb-9952-14685b632cb9",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version eb794345",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "eb794345-94a5-402f-bce0-1548ef02aca8",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T05:58:39.267698Z"
+          },
+          {
+            "id": "de800007-726e-4cf1-ab01-679da4d0dfe0",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 17047fc8",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "17047fc8-99c2-4d09-8d36-18768ab490e5",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T05:58:15.509539Z"
+          },
+          {
+            "id": "b8787fae-3105-4317-b6a5-168e5eb92eb9",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 25b22f0d",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "25b22f0d-65ce-4494-8220-431388a028f5",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T05:55:49.728238Z"
+          },
+          {
+            "id": "ed2cfcf3-8140-4357-a7ae-75d7edd7ac22",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 473748be",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "473748be-b44a-4582-8ecc-f363d1778ff1",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T05:54:52.405975Z"
+          },
+          {
+            "id": "6e962b7b-5454-4079-ba66-aca867b71666",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version dbeffaf3",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "dbeffaf3-9bf3-427f-a653-d041cc012af8",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T05:54:42.883093Z"
+          },
+          {
+            "id": "25469c8a-02df-49d0-a13e-8c72b8c97fd9",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Enable low-noise automatic prospect radar with rotating one-query scans and duplicate screening",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "45106cd7-49a1-4be3-97c0-b51617572bdf",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T04:49:52.47982Z"
+          },
+          {
+            "id": "14bbfaa4-6a5d-466c-8f0f-2dc353095ff0",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "45106cd7-49a1-4be3-97c0-b51617572bdf",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-08T04:49:50.669911Z"
+          },
+          {
+            "id": "eabc7cc9-2970-4cbc-83b9-7105f673ac4d",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Tighten Gemini lead qualification and correct contact verification labels",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "879f2452-5d8f-4738-8acb-718b05ce530d",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T18:01:12.05759Z"
+          },
+          {
+            "id": "002a0b05-08b8-48b5-b488-b4e5b820000d",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "879f2452-5d8f-4738-8acb-718b05ce530d",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T18:01:09.631457Z"
+          },
+          {
+            "id": "9138a980-b9b0-4b70-a644-a9c9d7158de6",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Restore Bing discovery and Gemini evidence-based prospect qualification helpers",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "4162e997-a09c-474d-a8b8-2bab52a45bba",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T15:03:31.657576Z"
+          },
+          {
+            "id": "8bc26183-fe59-4c63-88e4-22dda48b2956",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "4162e997-a09c-474d-a8b8-2bab52a45bba",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T15:03:30.296028Z"
+          },
+          {
+            "id": "c3e2138c-320d-4414-9c04-499dd297ceac",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Restore missing 12-query public prospect search configuration",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "f1213720-ad97-4ac9-b779-9f712a39057e",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:56:52.087725Z"
+          },
+          {
+            "id": "a1fd32f7-2fd5-462e-8605-2b1a32bf9fa2",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "f1213720-ad97-4ac9-b779-9f712a39057e",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:56:51.395276Z"
+          },
+          {
+            "id": "9c09051d-61de-434d-abfb-c5fbac750b8a",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Activate prospect scan fatal-error reporting patch",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "50d8b8f0-bce3-42f6-9a27-a2d681cb3e95",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:52:30.030292Z"
+          },
+          {
+            "id": "1273d82c-25e4-4b6f-a3e0-b7b64ecc2605",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Report fatal prospect scan errors to owner instead of leaving only the starting notice",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "0b017fee-4048-47ca-94eb-9d0c14f0597f",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:52:17.973003Z"
+          },
+          {
+            "id": "71071a5e-9613-4a0b-bbda-9f77d2cc6367",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "50d8b8f0-bce3-42f6-9a27-a2d681cb3e95",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:52:16.822297Z"
+          },
+          {
+            "id": "4fc0888b-8b28-4e79-8d3b-b1504cddac11",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Restore missing Telegram Bot API helper required by all command replies",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "0b017fee-4048-47ca-94eb-9d0c14f0597f",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:44:38.548102Z"
+          },
+          {
+            "id": "a6e14ecf-1450-4aa2-a544-f1a1e3c5c123",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "0b017fee-4048-47ca-94eb-9d0c14f0597f",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:44:37.319877Z"
+          },
+          {
+            "id": "32ddae32-1b58-4f26-98f7-d2aa67ae90f4",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Fix webhook JSON response helper causing /start and /help to return HTTP 500",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "bd10b43e-0fcc-4d1e-80a3-5eb107db98e4",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:41:12.270545Z"
+          },
+          {
+            "id": "0c5594e0-31bc-4ccb-91f6-0726cdbf9678",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "bd10b43e-0fcc-4d1e-80a3-5eb107db98e4",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:41:11.249118Z"
+          },
+          {
+            "id": "35fe3814-c08c-48b0-9612-6f983397ee7c",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Add transparent prospect scan pre-filter diagnostics",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "09987666-43ef-4663-a5f0-67bf1a08b89d",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:33:32.049187Z"
+          },
+          {
+            "id": "117dc4b9-c40d-43a0-8279-f3fe524a07c8",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "09987666-43ef-4663-a5f0-67bf1a08b89d",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:33:31.271294Z"
+          },
+          {
+            "id": "430a7f9f-4150-48b9-bd2f-b76832415192",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Restore missing Telegram Bot API helper used by webhook and prospect alerts",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "1952160d-0378-4156-9f7f-ba2975368004",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:28:19.26616Z"
+          },
+          {
+            "id": "20ec4d18-27c3-45cd-935f-53b5ce7af0aa",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "1952160d-0378-4156-9f7f-ba2975368004",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:28:18.309249Z"
+          },
+          {
+            "id": "2bcaa255-8dd0-4aba-b7c6-7d9de4032cc4",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Require per-item AI classifications and separate AI classification failures from prospect rejections",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "5d1bd7ad-8f49-478f-97f9-5e32041d7654",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:19:14.327535Z"
+          },
+          {
+            "id": "ed82a830-13b1-4004-941d-41b48be835cb",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "5d1bd7ad-8f49-478f-97f9-5e32041d7654",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:19:13.351784Z"
+          },
+          {
+            "id": "a9662b2e-92e0-4f1b-80b6-0b725b3d674d",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Add prospect relevance pre-filter and batched AI classification",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "662764e7-6567-408b-9dd3-287de86a8885",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:18:49.501024Z"
+          },
+          {
+            "id": "173c6509-bc2e-4f4b-a7dd-56429abd3eed",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "662764e7-6567-408b-9dd3-287de86a8885",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T14:18:48.529995Z"
+          },
+          {
+            "id": "f45079c5-56c1-48fe-8340-54e751e7e623",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Add prospect screening report with screened-out candidates and reasons",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "bfd99540-87b4-4f89-bf27-5e5dc41f64e8",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T13:58:21.811789Z"
+          },
+          {
+            "id": "87abf406-2063-437c-9f02-aa7c57ecbba4",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "bfd99540-87b4-4f89-bf27-5e5dc41f64e8",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T13:58:21.092534Z"
+          },
+          {
+            "id": "df81eea6-d629-49a2-a668-b4ac3c82d60c",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Register dedicated Prospect Radar Telegram group and route prospect cards",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "c9872705-0350-4a63-9205-72524b94b40b",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T13:51:14.488683Z"
+          },
+          {
+            "id": "2512a269-c125-4b0c-bf7d-9d6a287b2e05",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "c9872705-0350-4a63-9205-72524b94b40b",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T13:51:05.485913Z"
+          },
+          {
+            "id": "e06666af-e608-4805-999d-269e9e308c28",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Prioritize decision-makers with explicit project buying intent",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "303dd6b0-f7b8-40d5-8b81-021f80db8351",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T13:39:38.6327Z"
+          },
+          {
+            "id": "9103f962-7c65-4b27-87f8-924cfb3e0593",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "303dd6b0-f7b8-40d5-8b81-021f80db8351",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T13:39:24.943229Z"
+          },
+          {
+            "id": "25ec2412-85d0-4925-9813-502b8c0fd603",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Activate broader multi-platform public prospect discovery",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "81ad380b-5472-4926-8482-fb8bd432f66d",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T13:34:55.501619Z"
+          },
+          {
+            "id": "922159a9-1700-485e-82c9-47b39c17e8e0",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Activate three-tier prospect verification labels",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "79d3a2aa-14b1-47f4-92fd-1b900a15c2b8",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T13:25:56.050239Z"
+          }
+        ]
+      },
+      "success": true,
+      "errors": [],
+      "messages": [],
+      "result_info": {
+        "page": 1,
+        "per_page": 100,
+        "count": 100,
+        "total_count": 128,
+        "total_pages": 2
+      }
+    },
+    "page2": {
+      "result": {
+        "deployments": [
+          {
+            "id": "caa5448b-e8a5-4a94-9bf2-56a5a1e23a0f",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deploy public contact detection",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "ae846ced-d5e3-43e3-85ff-ba0c7949a1a9",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T13:25:39.453297Z"
+          },
+          {
+            "id": "1c8306ad-8b70-4e10-bdf1-e49fcd25fdab",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Improve prospect scan diagnostics and correct destination reporting",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "0b713f64-a24a-4c47-b983-27ba298dc4b0",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T13:19:45.262047Z"
+          },
+          {
+            "id": "a3bdf4c3-86f6-4f82-9766-47dd1ce60abe",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "79d158ba-2ef3-4280-ba46-8bbbf505f6bc",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T13:09:44.095871Z"
+          },
+          {
+            "id": "ddca2421-2c81-4054-b620-acf467542919",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deploy automatic public prospect scouting with secret and KV bindings preserved",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "f6023f89-377c-4d5e-91cb-41622b20336e",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T12:54:36.116305Z"
+          },
+          {
+            "id": "a4f5bdd6-1631-4a73-997e-8c9634cec821",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Fix Telegram Opportunities group registration a...",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "6b3961a5-e23a-4030-a493-0262f6d7105f",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T11:31:35.514Z"
+          },
+          {
+            "id": "434c467d-ab69-4992-8f12-9835967c42f3",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deploy CITY COMMUNITY 2.0 monitoring and admin alert groundwork",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "a072a473-25d3-44d3-a925-90dddfbfda2a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T10:08:56.580367Z"
+          },
+          {
+            "id": "11393447-d361-4a9f-87a6-75e1ca088042",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "8ec642dd-5fae-4b25-9ea1-d75cf95c4c9a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T09:49:09.721643Z"
+          },
+          {
+            "id": "a5e373d0-070b-459a-a013-27324f9c3cf7",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "47d0642b-d7e4-4483-898d-32ca977d7df8",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T09:44:49.802331Z"
+          },
+          {
+            "id": "6a2784e9-d507-454f-8690-6f5f1140145d",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "9a55dc8d-4586-4407-a8d8-96e2ece8bc7a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T09:41:22.363913Z"
+          },
+          {
+            "id": "874997e6-3205-4701-b226-e6e24e181162",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "a2129ae4-aed2-49dd-bd7b-b7b7ebf77e6c",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T09:20:46.77406Z"
+          },
+          {
+            "id": "eeae7ded-9931-443b-a97e-09fa2b34fb65",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "16a7b4d3-c830-4026-bd22-5402692bcf11",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T09:16:54.555384Z"
+          },
+          {
+            "id": "fd495628-6eeb-444d-90ca-a0d49b329c0f",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "da0c34c5-36ad-4af4-aac8-ea54972b885a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T09:16:33.436376Z"
+          },
+          {
+            "id": "c3042015-c0b1-4024-bd15-fe3f70baaf8d",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "4c51b5ee-6cca-4837-ad63-0bf60ee67ece",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T09:15:56.670218Z"
+          },
+          {
+            "id": "e6c5b0f1-a45b-42e5-b799-a53fa5290009",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "f7b6d99c-af6b-4d9b-8296-1f24f5c6d754",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T09:15:56.296978Z"
+          },
+          {
+            "id": "6eeb0d1d-f563-4c5e-a895-43c55c2ef06b",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "4ac78e97-cdf5-4508-8893-51392920aa7a",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T09:12:47.126458Z"
+          },
+          {
+            "id": "be799671-489c-41d0-b7ab-01e81a9b9a6b",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 5c42e799",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "5c42e799-30b7-4273-a3f1-9e3d381ec18f",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T08:23:54.35376Z"
+          },
+          {
+            "id": "bcad045a-4cb3-460b-a4de-8b08ce3174ee",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 5ead239e",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "5ead239e-fc45-42a3-b95c-405c818334cb",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T08:23:48.390269Z"
+          },
+          {
+            "id": "2eff2460-715a-4ee9-bd16-da1eafef772c",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "675263b0-79b4-4e6d-898d-40ed632d3b56",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T08:09:43.651515Z"
+          },
+          {
+            "id": "37a96c6a-795f-4a84-bf0a-acb471a4dc96",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/triggered_by": "secret"
+            },
+            "versions": [
+              {
+                "version_id": "732c7f95-65e2-4c0e-a51f-219c643933ea",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T08:09:43.204227Z"
+          },
+          {
+            "id": "37e8db87-d091-4d67-9b36-703196ffb93b",
+            "source": "api",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deploy CITY COMMUNITY Telegram and Gemini webho...",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "b0533cf5-67cd-4137-88ae-f732fd705ea1",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T08:09:25.268275Z"
+          },
+          {
+            "id": "22e35657-d927-4838-80ff-7699dd9f6846",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 5b88be90",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "5b88be90-8dc7-4498-a5c8-886c8aeb25c0",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T08:03:05.083068Z"
+          },
+          {
+            "id": "451401d8-b183-4ec3-8c55-0ca57514f2b6",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 02fce01c",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "02fce01c-5d08-4462-b448-e798de7f0f5b",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T08:02:27.818944Z"
+          },
+          {
+            "id": "bb17c5a7-f8fa-4f19-96b7-cca04bf36a2f",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 0428ac78",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "0428ac78-e861-4bcc-9d66-b99914dbe4d0",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-07T07:48:49.33924Z"
+          },
+          {
+            "id": "cd9c78f9-e7be-4312-ad26-7d6d22f96fe1",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version d9b23f3a",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "d9b23f3a-4708-4dae-aa3e-b7c9657d806e",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-05T17:29:11.083426Z"
+          },
+          {
+            "id": "e9cdc92d-0749-4e0e-b722-795f00df2c0d",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version fdc30ef2",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "fdc30ef2-5618-4f42-8fac-29442846201e",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-05T17:28:48.446491Z"
+          },
+          {
+            "id": "88657f62-c649-49c8-a6a7-3f465f717318",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 4ccc82b0",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "4ccc82b0-fadd-451c-af79-6da321d5ffc7",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-05T17:19:16.743408Z"
+          },
+          {
+            "id": "5e0db537-bc65-4d4f-a7c9-0ad5ef4e5f7e",
+            "source": "dash",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Deployed version 6a4cd1a5",
+              "workers/triggered_by": "deployment"
+            },
+            "versions": [
+              {
+                "version_id": "6a4cd1a5-bf03-4714-82f8-e1e4d7b941d8",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-05T17:09:27.598476Z"
+          },
+          {
+            "id": "e2234504-4a9e-4a1c-8818-ead9972a7802",
+            "source": "dash_template",
+            "strategy": "percentage",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "annotations": {
+              "workers/message": "Automatic deployment on upload.",
+              "workers/triggered_by": "upload"
+            },
+            "versions": [
+              {
+                "version_id": "b0154a2e-5946-498a-999f-c2cd686eb5c1",
+                "percentage": 100
+              }
+            ],
+            "created_on": "2026-12-05T10:32:52.104525Z"
+          }
+        ]
+      },
+      "success": true,
+      "errors": [],
+      "messages": [],
+      "result_info": {
+        "page": 2,
+        "per_page": 100,
+        "count": 28,
+        "total_count": 128,
+        "total_pages": 2
+      }
+    }
+  },
+  "versions": {
+    "page1": {
+      "result": {
+        "items": [
+          {
+            "id": "592e0670-00c0-4ead-84db-f26f3fb728ec",
+            "number": 128,
+            "metadata": {
+              "created_on": "2026-12-14T22:03:33.322882Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "bf7e6d39-3a06-4577-af39-253b2e6874c3",
+            "number": 127,
+            "metadata": {
+              "created_on": "2026-12-11T04:02:22.29581Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/message": "Deleted Workers AI binding AI",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "464cbf5c-7bf9-4824-99f6-f3c255ffa4f4",
+            "number": 126,
+            "metadata": {
+              "created_on": "2026-12-09T23:52:37.842014Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/message": "Add secret: city-community-ai",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "8ca2e9ba-d727-434a-b775-6a543e33de9e",
+            "number": 125,
+            "metadata": {
+              "created_on": "2026-12-09T23:21:34.031772Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/message": "Connect CITY COMMUNITY text AI and prospect screening to AI Gateway dynamic route",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "4dcadd40-de74-4c39-b0d6-de5d65ef9d7a",
+            "number": 124,
+            "metadata": {
+              "created_on": "2026-12-09T13:18:21.805172Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/message": "Added Workers AI binding AI",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "a8a45301-aa3c-4fb7-b7b3-f2c60c28afb8",
+            "number": 123,
+            "metadata": {
+              "created_on": "2026-12-09T13:11:06.845115Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/message": "Add secret: GROQ_API_KEY",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "6f58afe4-75aa-4b14-854d-5be7dc45b581",
+            "number": 122,
+            "metadata": {
+              "created_on": "2026-12-09T13:10:41.240796Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/message": "Deleted Secret binding city-community-groq",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "19148f4d-3f85-408c-9896-a2758562b2d5",
+            "number": 121,
+            "metadata": {
+              "created_on": "2026-12-09T12:58:05.57287Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/message": "Add secret: city-community-groq",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "f5441fe5-fe47-49be-929a-431488cde683",
+            "number": 120,
+            "metadata": {
+              "created_on": "2026-12-09T08:13:35.299217Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/message": "Add Telegram status and channel registration shortcuts to the command keyboard and require explicit channel Post Messages permission",
+              "workers/tag": "city-community-telegram-status-v2",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "9bf9e825-cb04-4c5a-b210-cdc8d0581a83",
+            "number": 119,
+            "metadata": {
+              "created_on": "2026-12-09T08:11:07.430168Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/message": "Make Telegram channel registration verifiable; add owner-only announcement channel registration and live status checks for webhook, command menu, groups and channel permissions",
+              "workers/tag": "city-community-telegram-status-v1",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "6be41473-2461-471f-8599-7c47552f0ea3",
+            "number": 118,
+            "metadata": {
+              "created_on": "2026-12-09T08:08:48.507322Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/message": "Move scan cursor, scan history, daily cap and lock test status into Durable Object SQLite; preserve existing KV records and reduce free-tier KV writes",
+              "workers/tag": "city-community-lock-state-v2",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "94d96418-ca92-4d54-bf82-c9d44acf8486",
+            "number": 117,
+            "metadata": {
+              "created_on": "2026-12-09T08:05:18.783488Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/message": "Add atomic Durable Object lease locks with fencing for prospect scans, notification sweeps and per-notification delivery; preserve KV and all secret bindings",
+              "workers/tag": "city-community-lock-v1",
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "3c9228ad-fc29-4f95-ae28-46988b999c40",
+            "number": 116,
+            "metadata": {
+              "created_on": "2026-12-09T08:05:17.320451Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add atomic Durable Object lease locks with fencing for prospect scans, notification sweeps and per-notification delivery; preserve KV and all secret bindings",
+              "workers/tag": "city-community-lock-v1",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "bec7b01d-470f-4847-9fc8-8128464e8537",
+            "number": 115,
+            "metadata": {
+              "created_on": "2026-12-09T07:33:29.07634Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Enforce maximum five newly qualified prospects per day across incremental and daily scans",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "925f3ac9-be5e-48a6-9169-1fb8d3de4821",
+            "number": 114,
+            "metadata": {
+              "created_on": "2026-12-09T07:32:59.499316Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Avoid duplicate notification sweeps at 09:30 UTC when daily scan and 15-minute trigger coincide",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "d6e760ca-7e66-45f2-99e8-638c07b41e35",
+            "number": 113,
+            "metadata": {
+              "created_on": "2026-12-09T07:32:44.437612Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Separate scheduled daily scan marker so earlier manual scans cannot suppress the 10:30 Lagos main scan",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "df5475b0-3565-4da7-a5a3-3a701a21a3a5",
+            "number": 112,
+            "metadata": {
+              "created_on": "2026-12-09T07:32:01.233872Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Remove temporary one-time test invocation route; retain authenticated admin controls and verified incremental scanning",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "66e58c1e-ab9f-432e-ab43-253cf4323f3a",
+            "number": 111,
+            "metadata": {
+              "created_on": "2026-12-09T07:31:33.542263Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Temporary one-time operations for isolated test and immediate scan; remove after execution",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "e9a5c53f-a40c-45f4-af6c-b4cc95d0e87f",
+            "number": 110,
+            "metadata": {
+              "created_on": "2026-12-09T07:30:42.435437Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Enable 15-minute incremental prospect discovery, authenticated immediate scan, and isolated Telegram retry tests",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "38d2977a-1592-4e1b-916c-c0ef06b363a4",
+            "number": 109,
+            "metadata": {
+              "created_on": "2026-12-09T07:18:22.806083Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Run Telegram delivery recovery every 15 minutes without triggering prospect scans; preserve daily scan schedule",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "a3a7a546-9e82-469a-945a-305725890b35",
+            "number": 108,
+            "metadata": {
+              "created_on": "2026-12-09T02:17:34.12793Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Tighten opportunity freshness and paginate persistent Telegram retry recovery",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "a2f863af-ea06-4e86-b04b-c875a6c35b9f",
+            "number": 107,
+            "metadata": {
+              "created_on": "2026-12-09T02:16:11.612819Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add independent Telegram delivery tracking, retry recovery, and verified decision-maker qualification",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "a074a913-0025-480c-adc8-959b8970470a",
+            "number": 106,
+            "metadata": {
+              "created_on": "2026-12-09T02:10:15.828427Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "0516b932-2068-4b65-a592-a077abfc1f57",
+            "number": 105,
+            "metadata": {
+              "created_on": "2026-12-09T02:09:49.045199Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "109186f1-e334-41d4-8a92-9e075b23c4f5",
+            "number": 104,
+            "metadata": {
+              "created_on": "2026-12-09T01:50:47.462632Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "e6c2f2b9-e3c3-487a-9579-efcae121ade8",
+            "number": 103,
+            "metadata": {
+              "created_on": "2026-12-09T01:42:35.961238Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Fix daily prospect scanner query rotation",
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "48f10603-aff0-4745-9ff0-f863a8666f6a",
+            "number": 102,
+            "metadata": {
+              "created_on": "2026-12-09T01:41:57.568295Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Repair CITY COMMUNITY prospect scanner and registration commands",
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "8a7f0144-f37f-404e-8671-246bb36d6f8e",
+            "number": 101,
+            "metadata": {
+              "created_on": "2026-12-09T00:38:51.67795Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "7fc6dd0d-4648-4460-9edc-b4c4ab21e385",
+            "number": 100,
+            "metadata": {
+              "created_on": "2026-12-08T16:21:08.464026Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "381f2ecf-09a1-47ee-a488-62fb6ad9a172",
+            "number": 99,
+            "metadata": {
+              "created_on": "2026-12-08T16:20:29.053422Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "ff39422c-eaa0-4f46-834b-0f6aa1e59a2e",
+            "number": 98,
+            "metadata": {
+              "created_on": "2026-12-08T16:16:34.334595Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "4e192bb1-6a38-4714-9cfb-dfcf7b70b99a",
+            "number": 97,
+            "metadata": {
+              "created_on": "2026-12-08T16:01:32.698392Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "ad8adf78-c96d-4675-b4d5-ab9b0db100da",
+            "number": 96,
+            "metadata": {
+              "created_on": "2026-12-08T15:58:18.891966Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "400a14ae-e17c-4cd1-9d79-4ea9b0714482",
+            "number": 95,
+            "metadata": {
+              "created_on": "2026-12-08T15:47:49.1447Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "eebfc9b6-a912-4e70-ab28-5429b85466e7",
+            "number": 94,
+            "metadata": {
+              "created_on": "2026-12-08T15:46:58.124188Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "5df0a313-7749-4324-9ec7-f5fc2502b03a",
+            "number": 93,
+            "metadata": {
+              "created_on": "2026-12-08T15:36:16.189085Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "26bf27c8-c124-4356-9b82-11242d690e58",
+            "number": 92,
+            "metadata": {
+              "created_on": "2026-12-08T15:35:56.064802Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "a5f0d1bd-c941-4a1f-83a4-edc00d135740",
+            "number": 91,
+            "metadata": {
+              "created_on": "2026-12-08T15:35:00.741581Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "ada7c784-df46-4037-b055-9a75c2cd6924",
+            "number": 90,
+            "metadata": {
+              "created_on": "2026-12-08T15:18:20.904256Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "3da98e05-b0e1-4b89-ae14-e52506ee0db3",
+            "number": 89,
+            "metadata": {
+              "created_on": "2026-12-08T15:18:00.842673Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "8689e88a-1aa8-4f83-a386-7c261acb53bf",
+            "number": 88,
+            "metadata": {
+              "created_on": "2026-12-08T15:11:40.250069Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "8d21b8ba-ba71-47d7-b130-2b7e64bcd6aa",
+            "number": 87,
+            "metadata": {
+              "created_on": "2026-12-08T15:02:45.789799Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "f3c8f417-1697-4779-a469-7811950703fe",
+            "number": 86,
+            "metadata": {
+              "created_on": "2026-12-08T14:55:31.918688Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "9a270ee0-6e04-4970-b4fa-c9c04148803d",
+            "number": 85,
+            "metadata": {
+              "created_on": "2026-12-08T14:44:28.474138Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "4cdeaa77-fe53-4686-88b4-acd20ca4cb00",
+            "number": 84,
+            "metadata": {
+              "created_on": "2026-12-08T14:32:54.007659Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "c664fde1-c306-4de5-aca0-8e0109494abd",
+            "number": 83,
+            "metadata": {
+              "created_on": "2026-12-08T14:29:21.25671Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "42c79941-f862-4d3b-8b0d-c36ba0a6366c",
+            "number": 82,
+            "metadata": {
+              "created_on": "2026-12-08T14:05:22.04878Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "8ae9c231-2a90-4c59-b69c-c235e845bb81",
+            "number": 81,
+            "metadata": {
+              "created_on": "2026-12-08T14:03:23.566457Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "a3becbea-5e20-4cb7-826e-b0969ccf3358",
+            "number": 80,
+            "metadata": {
+              "created_on": "2026-12-08T14:03:06.954222Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "f62c88cc-4ce5-4ffb-90b1-044112cf5c9a",
+            "number": 79,
+            "metadata": {
+              "created_on": "2026-12-08T14:00:33.446028Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "d6ec27ba-0b41-4271-807e-656f6c71dee8",
+            "number": 78,
+            "metadata": {
+              "created_on": "2026-12-08T13:58:41.109244Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add secret: GOOGLE_MAPS_API_KEY",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "d5c606b9-bc67-4186-8307-372c197956bc",
+            "number": 77,
+            "metadata": {
+              "created_on": "2026-12-08T11:34:15.867254Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "7e580f93-7d69-426d-9af6-649ba4fa9c0d",
+            "number": 76,
+            "metadata": {
+              "created_on": "2026-12-08T11:30:36.523565Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "d474705c-83fb-4af7-9477-d4760d57c05c",
+            "number": 75,
+            "metadata": {
+              "created_on": "2026-12-08T11:25:36.578527Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "a366a521-b483-4893-a2c4-383873cf7841",
+            "number": 74,
+            "metadata": {
+              "created_on": "2026-12-08T11:23:26.731924Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "d466e30b-a3b5-4124-a0f6-da246c442765",
+            "number": 73,
+            "metadata": {
+              "created_on": "2026-12-08T11:16:20.922563Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "a2a4dc2f-de78-44d9-ac3f-cae87e04d39a",
+            "number": 72,
+            "metadata": {
+              "created_on": "2026-12-08T11:03:53.959575Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "4dd10907-c826-444b-b13a-6596f1f47043",
+            "number": 71,
+            "metadata": {
+              "created_on": "2026-12-08T11:03:23.931741Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "fc46b2c4-7fe7-44ca-af60-d35d653df6a8",
+            "number": 70,
+            "metadata": {
+              "created_on": "2026-12-08T10:07:39.742605Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "f9cc2810-f881-4b7c-b525-e534e96a65cc",
+            "number": 69,
+            "metadata": {
+              "created_on": "2026-12-08T09:04:12.654316Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "f13f21e1-9555-47f7-9b31-12342410bd4e",
+            "number": 68,
+            "metadata": {
+              "created_on": "2026-12-08T09:04:11.913206Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "af6735f0-80f6-48b6-bdf9-1c07f77280db",
+            "number": 67,
+            "metadata": {
+              "created_on": "2026-12-08T08:44:53.915515Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "028c39f7-7e90-4c21-8c2c-289bd2b43b9d",
+            "number": 66,
+            "metadata": {
+              "created_on": "2026-12-08T08:39:56.467665Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "7f08aed4-42fe-450e-b3bd-f03533de5d2a",
+            "number": 65,
+            "metadata": {
+              "created_on": "2026-12-08T08:39:08.274128Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "61711bc9-d1a9-4b23-9bdb-83dbbf5b852e",
+            "number": 64,
+            "metadata": {
+              "created_on": "2026-12-08T06:44:07.045328Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "645a681b-e2c7-48e6-a8a3-84019cfa403f",
+            "number": 63,
+            "metadata": {
+              "created_on": "2026-12-08T06:41:38.69877Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "03333961-859d-44c6-a63a-e8caf75f2819",
+            "number": 62,
+            "metadata": {
+              "created_on": "2026-12-08T06:38:01.269565Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "1b2508ee-9c50-413c-bf89-951a87581464",
+            "number": 61,
+            "metadata": {
+              "created_on": "2026-12-08T06:36:07.342034Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add secret: GEMINI_API_KEYY",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "4215b2f1-a2de-46fc-a9db-8324a8fd6112",
+            "number": 60,
+            "metadata": {
+              "created_on": "2026-12-08T06:00:17.562936Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add secret: GMAIL_APP_PASSWORDD",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "41f8d88a-9298-47a4-9571-459281abc144",
+            "number": 59,
+            "metadata": {
+              "created_on": "2026-12-08T05:59:33.064262Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add secret: GMAIL_SENDER_EMAILL",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "eb794345-94a5-402f-bce0-1548ef02aca8",
+            "number": 58,
+            "metadata": {
+              "created_on": "2026-12-08T05:58:38.432315Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Deleted Variable binding GMAIL_SENDER_EMAIL",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "17047fc8-99c2-4d09-8d36-18768ab490e5",
+            "number": 57,
+            "metadata": {
+              "created_on": "2026-12-08T05:58:14.301495Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add variable: GMAIL_SENDER_EMAIL",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "25b22f0d-65ce-4494-8220-431388a028f5",
+            "number": 56,
+            "metadata": {
+              "created_on": "2026-12-08T05:55:49.042578Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Deleted Secret binding GMAIL_SENDER_EMAIL",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "473748be-b44a-4582-8ecc-f363d1778ff1",
+            "number": 55,
+            "metadata": {
+              "created_on": "2026-12-08T05:54:51.635958Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Deleted Secret binding GMAIL_APP_PASSWORD",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "dbeffaf3-9bf3-427f-a653-d041cc012af8",
+            "number": 54,
+            "metadata": {
+              "created_on": "2026-12-08T05:54:42.09144Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Deleted Secret binding GEMINI_API_KEY",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "75c64cc9-3655-44c1-adba-f41520306dc9",
+            "number": 53,
+            "metadata": {
+              "created_on": "2026-12-08T05:49:22.541574Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add secret: GMAIL_SENDER_EMAIL",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "5c01b87c-9af2-4208-a3bd-07824f4f8d21",
+            "number": 52,
+            "metadata": {
+              "created_on": "2026-12-08T05:48:59.49549Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add secret: GMAIL_APP_PASSWORD",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "45106cd7-49a1-4be3-97c0-b51617572bdf",
+            "number": 51,
+            "metadata": {
+              "created_on": "2026-12-08T04:49:50.669911Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "879f2452-5d8f-4738-8acb-718b05ce530d",
+            "number": 50,
+            "metadata": {
+              "created_on": "2026-12-07T18:01:09.631457Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "4162e997-a09c-474d-a8b8-2bab52a45bba",
+            "number": 49,
+            "metadata": {
+              "created_on": "2026-12-07T15:03:30.296028Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "f1213720-ad97-4ac9-b779-9f712a39057e",
+            "number": 48,
+            "metadata": {
+              "created_on": "2026-12-07T14:56:51.395276Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "50d8b8f0-bce3-42f6-9a27-a2d681cb3e95",
+            "number": 47,
+            "metadata": {
+              "created_on": "2026-12-07T14:52:16.822297Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "0b017fee-4048-47ca-94eb-9d0c14f0597f",
+            "number": 46,
+            "metadata": {
+              "created_on": "2026-12-07T14:44:37.319877Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "bd10b43e-0fcc-4d1e-80a3-5eb107db98e4",
+            "number": 45,
+            "metadata": {
+              "created_on": "2026-12-07T14:41:11.249118Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "09987666-43ef-4663-a5f0-67bf1a08b89d",
+            "number": 44,
+            "metadata": {
+              "created_on": "2026-12-07T14:33:31.271294Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "1952160d-0378-4156-9f7f-ba2975368004",
+            "number": 43,
+            "metadata": {
+              "created_on": "2026-12-07T14:28:18.309249Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "5d1bd7ad-8f49-478f-97f9-5e32041d7654",
+            "number": 42,
+            "metadata": {
+              "created_on": "2026-12-07T14:19:13.351784Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "662764e7-6567-408b-9dd3-287de86a8885",
+            "number": 41,
+            "metadata": {
+              "created_on": "2026-12-07T14:18:48.529995Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "bfd99540-87b4-4f89-bf27-5e5dc41f64e8",
+            "number": 40,
+            "metadata": {
+              "created_on": "2026-12-07T13:58:21.092534Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "c9872705-0350-4a63-9205-72524b94b40b",
+            "number": 39,
+            "metadata": {
+              "created_on": "2026-12-07T13:51:05.485913Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "303dd6b0-f7b8-40d5-8b81-021f80db8351",
+            "number": 38,
+            "metadata": {
+              "created_on": "2026-12-07T13:39:24.943229Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "81ad380b-5472-4926-8482-fb8bd432f66d",
+            "number": 37,
+            "metadata": {
+              "created_on": "2026-12-07T13:34:55.052415Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Expand free public prospect discovery across indexed social and community sources",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "79d3a2aa-14b1-47f4-92fd-1b900a15c2b8",
+            "number": 36,
+            "metadata": {
+              "created_on": "2026-12-07T13:25:55.529782Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add explicit unverified prospect review tier",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "ae846ced-d5e3-43e3-85ff-ba0c7949a1a9",
+            "number": 35,
+            "metadata": {
+              "created_on": "2026-12-07T13:25:39.073008Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add public Telegram, phone and identity contact extraction with verification tiers",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "0b713f64-a24a-4c47-b983-27ba298dc4b0",
+            "number": 34,
+            "metadata": {
+              "created_on": "2026-12-07T13:19:44.889758Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "79d158ba-2ef3-4280-ba46-8bbbf505f6bc",
+            "number": 33,
+            "metadata": {
+              "created_on": "2026-12-07T13:09:27.22569Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "f6023f89-377c-4d5e-91cb-41622b20336e",
+            "number": 32,
+            "metadata": {
+              "created_on": "2026-12-07T12:54:32.373295Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add automatic public prospect scouting while preserving existing secrets and KV bindings",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "6b3961a5-e23a-4030-a493-0262f6d7105f",
+            "number": 31,
+            "metadata": {
+              "created_on": "2026-12-07T11:31:35.514Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Fix Telegram Opportunities group registration and preserve existing secret bindings",
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "a072a473-25d3-44d3-a925-90dddfbfda2a",
+            "number": 30,
+            "metadata": {
+              "created_on": "2026-12-07T10:08:49.902432Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "CITY COMMUNITY 2.0: smarter guidance, admin registration and opportunity monitoring",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "8ec642dd-5fae-4b25-9ea1-d75cf95c4c9a",
+            "number": 29,
+            "metadata": {
+              "created_on": "2026-12-07T09:49:09.721643Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          }
+        ]
+      },
+      "success": true,
+      "errors": null,
+      "messages": null,
+      "result_info": {
+        "page": 1,
+        "per_page": 100,
+        "count": 100,
+        "total_count": 128
+      }
+    },
+    "page2": {
+      "result": {
+        "items": [
+          {
+            "id": "47d0642b-d7e4-4483-898d-32ca977d7df8",
+            "number": 28,
+            "metadata": {
+              "created_on": "2026-12-07T09:44:49.802331Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "9a55dc8d-4586-4407-a8d8-96e2ece8bc7a",
+            "number": 27,
+            "metadata": {
+              "created_on": "2026-12-07T09:41:22.363913Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "a2129ae4-aed2-49dd-bd7b-b7b7ebf77e6c",
+            "number": 26,
+            "metadata": {
+              "created_on": "2026-12-07T09:20:46.77406Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "16a7b4d3-c830-4026-bd22-5402692bcf11",
+            "number": 25,
+            "metadata": {
+              "created_on": "2026-12-07T09:16:54.555384Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "da0c34c5-36ad-4af4-aac8-ea54972b885a",
+            "number": 24,
+            "metadata": {
+              "created_on": "2026-12-07T09:16:33.436376Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "4c51b5ee-6cca-4837-ad63-0bf60ee67ece",
+            "number": 23,
+            "metadata": {
+              "created_on": "2026-12-07T09:15:56.670218Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "f7b6d99c-af6b-4d9b-8296-1f24f5c6d754",
+            "number": 22,
+            "metadata": {
+              "created_on": "2026-12-07T09:15:56.296978Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "4ac78e97-cdf5-4508-8893-51392920aa7a",
+            "number": 21,
+            "metadata": {
+              "created_on": "2026-12-07T09:12:47.126458Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "38165119-c674-4ac7-808d-01436431ce0b",
+            "number": 20,
+            "metadata": {
+              "created_on": "2026-12-07T09:07:21.62064Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add secret: TELEGRAM_BOT_TOKENN",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "65d43cc8-3927-4e70-b981-d9ae26a90994",
+            "number": 19,
+            "metadata": {
+              "created_on": "2026-12-07T08:24:34.529109Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add secret: GEMINI_API_KEY",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "5c42e799-30b7-4273-a3f1-9e3d381ec18f",
+            "number": 18,
+            "metadata": {
+              "created_on": "2026-12-07T08:23:53.564423Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Deleted Secret binding TELEGRAM_WEBHOOK_SECRET",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "5ead239e-fc45-42a3-b95c-405c818334cb",
+            "number": 17,
+            "metadata": {
+              "created_on": "2026-12-07T08:23:47.60661Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Deleted Secret binding SETUP_TOKEN",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "675263b0-79b4-4e6d-898d-40ed632d3b56",
+            "number": 16,
+            "metadata": {
+              "created_on": "2026-12-07T08:09:43.651515Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "732c7f95-65e2-4c0e-a51f-219c643933ea",
+            "number": 15,
+            "metadata": {
+              "created_on": "2026-12-07T08:09:43.204227Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": false
+            },
+            "annotations": {
+              "workers/triggered_by": "secret"
+            }
+          },
+          {
+            "id": "b0533cf5-67cd-4137-88ae-f732fd705ea1",
+            "number": 14,
+            "metadata": {
+              "created_on": "2026-12-07T08:09:25.268275Z",
+              "source": "api",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Deploy CITY COMMUNITY Telegram and Gemini webhook assistant",
+              "workers/triggered_by": "upload"
+            }
+          },
+          {
+            "id": "fefe04c5-907d-48dd-bd43-c60b42a59969",
+            "number": 13,
+            "metadata": {
+              "created_on": "2026-12-07T08:05:26.395162Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add variable: TELEGRAM_BOT_TOKEN",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "ff0c59f2-af0a-40e3-9e58-32c19b6b3f23",
+            "number": 12,
+            "metadata": {
+              "created_on": "2026-12-07T08:04:57.782225Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add variable: GEMINI_API_KEY",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "5b88be90-8dc7-4498-a5c8-886c8aeb25c0",
+            "number": 11,
+            "metadata": {
+              "created_on": "2026-12-07T08:03:04.177291Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Deleted Variable binding TELEGRAM_BOT_TOKEN",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "02fce01c-5d08-4462-b448-e798de7f0f5b",
+            "number": 10,
+            "metadata": {
+              "created_on": "2026-12-07T08:02:27.032446Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Deleted Variable binding GEMINI_API_KEY",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "3bb86e21-1ceb-4bfc-9c29-173912a2c376",
+            "number": 9,
+            "metadata": {
+              "created_on": "2026-12-07T07:50:12.704271Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add variable: GEMINI_API_KEY",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "be94edba-d46d-4eed-8c73-996a868e4f2a",
+            "number": 8,
+            "metadata": {
+              "created_on": "2026-12-07T07:49:28.429459Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add variable: TELEGRAM_BOT_TOKEN",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "0428ac78-e861-4bcc-9d66-b99914dbe4d0",
+            "number": 7,
+            "metadata": {
+              "created_on": "2026-12-07T07:48:48.370917Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Deleted Secret binding AAEqxJR8KwHdIOeN0mb35f7v...",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "e23d417e-8f24-49e7-bdd4-9030378400a9",
+            "number": 6,
+            "metadata": {
+              "created_on": "2026-12-05T17:41:20.197687Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Deleted Secret binding AQ.Ab8RN6JoQRDWF5l4j7VsR...",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "d9b23f3a-4708-4dae-aa3e-b7c9657d806e",
+            "number": 5,
+            "metadata": {
+              "created_on": "2026-12-05T17:29:09.423712Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Updated secret: AQ.Ab8RN6JoQRDWF5l4j7VsRnDVC0_N...",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "fdc30ef2-5618-4f42-8fac-29442846201e",
+            "number": 4,
+            "metadata": {
+              "created_on": "2026-12-05T17:28:47.252584Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Updated secret: AAEqxJR8KwHdIOeN0mb35f7viiNeMtg...",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "4ccc82b0-fadd-451c-af79-6da321d5ffc7",
+            "number": 3,
+            "metadata": {
+              "created_on": "2026-12-05T17:19:14.104829Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add secret: AQ.Ab8RN6JoQRDWF5l4j7VsRnDVC0_N1mhq...",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "6a4cd1a5-bf03-4714-82f8-e1e4d7b941d8",
+            "number": 2,
+            "metadata": {
+              "created_on": "2026-12-05T17:09:26.534937Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/message": "Add secret: AAEqxJR8KwHdIOeN0mb35f7viiNeMtgm7r4",
+              "workers/triggered_by": "version_upload"
+            }
+          },
+          {
+            "id": "b0154a2e-5946-498a-999f-c2cd686eb5c1",
+            "number": 1,
+            "metadata": {
+              "created_on": "2026-12-05T10:32:52.104525Z",
+              "source": "dash",
+              "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+              "author_email": "emmanueldigitalwebstudio@gmail.com",
+              "has_preview": true
+            },
+            "annotations": {
+              "workers/triggered_by": "upload"
+            }
+          }
+        ]
+      },
+      "success": true,
+      "errors": null,
+      "messages": null,
+      "result_info": {
+        "page": 2,
+        "per_page": 100,
+        "count": 28,
+        "total_count": 128
+      }
+    }
+  },
+  "note": "Read-only historical record. Secret values omitted."
+}
