@@ -1,0 +1,826 @@
+{
+  "archived_at": "2026-12-15",
+  "archive_scope": "Read-only Vercel project and deployment inventory. No project settings, domains, deployments or production branches were changed.",
+  "team_id": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+  "projects_inventory": {
+    "result": {
+      "projects": [
+        {
+          "id": "prj_oe9MoTnEZofi4s85trscnkihoyP9",
+          "name": "webdev-project-hub",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1797294240441,
+          "updatedAt": 1797294258611
+        },
+        {
+          "id": "prj_ECb7AOrJsUrgyc6Fnc7t3hBiF3hZ",
+          "name": "webdevdigital-studio",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1793294199563,
+          "updatedAt": 1797185369440
+        },
+        {
+          "id": "prj_Pk2Xt9CfYVpbm9Ni8qkpA2vyDUpN",
+          "name": "creator-link-hub-client-template",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1796227927619,
+          "updatedAt": 1796227946581
+        },
+        {
+          "id": "prj_bHQU5ST5xNRZ4KA6ty66KoyHrrGL",
+          "name": "blueframe-motion-studio",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1792614664147,
+          "updatedAt": 1792677838452
+        },
+        {
+          "id": "prj_ps2SHgMSZn6DA1GZzHgRoBQvZ2r8",
+          "name": "outreach-studio-emmy-5644",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1792304001855,
+          "updatedAt": 1792305828407
+        },
+        {
+          "id": "prj_MrPVhHO8SDiIZ64kn4Dw0kOU3kNi",
+          "name": "digital-web-services-lovable",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1792258853056,
+          "updatedAt": 1792258902376
+        },
+        {
+          "id": "prj_YJ5GCRjIET5FfN8uj3BoZD99qIOG",
+          "name": "price-paws-demo",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1791990423368,
+          "updatedAt": 1791991055914
+        },
+        {
+          "id": "prj_smo0DWH4JPfciUKdXll67sL0wYj4",
+          "name": "vtuber-creator-studio",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1791849821959,
+          "updatedAt": 1791853579526
+        },
+        {
+          "id": "prj_aDz7jhvqCqJ6ZzoFbjcUSwZ1GzPx",
+          "name": "digital-web-services",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1791387300363,
+          "updatedAt": 1791848529669
+        },
+        {
+          "id": "prj_wHrYl9LA4XCoE3Cldju9blsYd5l6",
+          "name": "taiwo-s-digital-studio-qgib",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789423446747,
+          "updatedAt": 1791287909195
+        },
+        {
+          "id": "prj_RTAtr8jb3GPulyWn49rpnMbCgHnp",
+          "name": "taiwo-s-digital-studio",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789422862649,
+          "updatedAt": 1791287889248
+        },
+        {
+          "id": "prj_yZSuQZPYXO1OMR6yA334WiHPZR4r",
+          "name": "synapseui",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1790980686258,
+          "updatedAt": 1790980729754
+        },
+        {
+          "id": "prj_8S8SYIuqKExtkkfOZ8LP116pmkhp",
+          "name": "scaleflow-fullstack-engineering-demo",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1790803187379,
+          "updatedAt": 1790803212477
+        },
+        {
+          "id": "prj_HBwOP2IpKIYZCKBmssU3f20min9m",
+          "name": "cloudconnect-communications-demo",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1790800208088,
+          "updatedAt": 1790800514563
+        },
+        {
+          "id": "prj_T71NphZ6qqVsH4IhaEjZNcN83K7B",
+          "name": "webdev",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789731982469,
+          "updatedAt": 1789754282851
+        },
+        {
+          "id": "prj_JwFNNICALOpn59lv3EprW10jYtJO",
+          "name": "lunea-skin-website",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789682498195,
+          "updatedAt": 1789730893650
+        },
+        {
+          "id": "prj_eJNDDQwbDLLgVhY959wQ6PtHbvML",
+          "name": "clientgrowth-ai-hub",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789651160039,
+          "updatedAt": 1789729439971
+        },
+        {
+          "id": "prj_OJc0RQXZWmJze5Un9PvSlIQzKo3R",
+          "name": "lun-a-skin-website-y8o5",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789681427500,
+          "updatedAt": 1789720118999
+        },
+        {
+          "id": "prj_e1lsjOOSlngiPtUO03hqqNnEaODc",
+          "name": "ab2612ab-lun-a-skin-website",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789681058263,
+          "updatedAt": 1789720109774
+        },
+        {
+          "id": "prj_4pfRxe8jRE9QBqvf7WXYmdJh847Z",
+          "name": "lun-a-skin-website-uzsi",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789681187883,
+          "updatedAt": 1789720101771
+        },
+        {
+          "id": "prj_E3inQV5zgFOok38DD4D7rua6GMXZ",
+          "name": "lun-a-skin-website",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789680807147,
+          "updatedAt": 1789720093742
+        },
+        {
+          "id": "prj_yTI2cxIaFEedsZYN47K4D1kwx1E5",
+          "name": "ab2612ab-clientgrowth-ai-hub",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789664281890,
+          "updatedAt": 1789714969547
+        },
+        {
+          "id": "prj_iIGbAy6ZwZTST4iV4k4wJWOOGSLs",
+          "name": "lunea-skin-website-live",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789682016242,
+          "updatedAt": 1789682016413
+        },
+        {
+          "id": "prj_bfYLgaxETk170GhD7kb2t71eJfHd",
+          "name": "scaleflow-ai-business-platform",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789671550828,
+          "updatedAt": 1789675301837
+        },
+        {
+          "id": "prj_hU1sgngpxu3DSaZ65YanySnSk1qq",
+          "name": "voltix-electronics-store",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789648220535,
+          "updatedAt": 1789650363133
+        },
+        {
+          "id": "prj_KlfusGAUs7ixYIsUtEkPWpym9gqT",
+          "name": "aureon-automotive-5w4s",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789636072254,
+          "updatedAt": 1789636072419
+        },
+        {
+          "id": "prj_A2EU66wOel7w6WDaKy8slOUk3KGq",
+          "name": "ab2612ab-aureon-automotivee",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789635646117,
+          "updatedAt": 1789635646212
+        },
+        {
+          "id": "prj_HKUcLky0cL3thA58RxXxiMCG0b7x",
+          "name": "ab2612ab-aureon-automotive",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789635621535,
+          "updatedAt": 1789635621626
+        },
+        {
+          "id": "prj_Y865NQ28wxSN6YtfAdxgMeo6VfLw",
+          "name": "aureon-automotive",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789634179388,
+          "updatedAt": 1789634179475
+        },
+        {
+          "id": "prj_szlC8eLnic0ZGU8pcxApyC0dzG1i",
+          "name": "novaframe-studios-lkm",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789601186839,
+          "updatedAt": 1789631678501
+        },
+        {
+          "id": "prj_FHwrlHBJs8T2vCZWWVrtTzTXqqim",
+          "name": "novaframe-studios",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789599621699,
+          "updatedAt": 1789599655873
+        },
+        {
+          "id": "prj_4kNrzGBuLfrVDKJuWcIj2x8d9wpE",
+          "name": "aremu-olusoji-associates",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789569538551,
+          "updatedAt": 1789577115790
+        },
+        {
+          "id": "prj_S23cYGEKJxy6WWVhFjzhbu6GnbWL",
+          "name": "dubai-vision-2-j8u8",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789563288271,
+          "updatedAt": 1789563374599
+        },
+        {
+          "id": "prj_64NaXaV2NPmuHYXhHDOh38qwAaE4",
+          "name": "dubai-vision-2",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789562644541,
+          "updatedAt": 1789562728839
+        },
+        {
+          "id": "prj_HVxoy8CVy3u865x5RQP0lPoy2GWR",
+          "name": "taiwo-emmanuel-designn",
+          "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+          "createdAt": 1789316689826,
+          "updatedAt": 1789511099693
+        }
+      ],
+      "pagination": {
+        "count": 35,
+        "prev": 1797294258611
+      }
+    }
+  },
+  "primary_projects": {
+    "webdevdigital_studio": {
+      "result": {
+        "id": "prj_ECb7AOrJsUrgyc6Fnc7t3hBiF3hZ",
+        "name": "webdevdigital-studio",
+        "framework": null,
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1793294199563,
+        "updatedAt": 1797185369440,
+        "nodeVersion": "26.x",
+        "live": false,
+        "latestDeployment": {
+          "id": "dpl_HuVgo2ga73qUBbhU36rMUdJeNdeo",
+          "url": "webdevdigital-studio-ljk4j1o86-emmy-5644.vercel.app",
+          "createdAt": 1797185368784,
+          "readyState": "READY",
+          "target": "production"
+        },
+        "domains": [
+          "webdevdigital-studio.vercel.app",
+          "webdevdigital-studio-emmy-5644.vercel.app"
+        ],
+        "passwordProtection": {
+          "enabled": false,
+          "deploymentType": null
+        },
+        "ssoProtection": {
+          "enabled": false,
+          "deploymentType": null
+        },
+        "trustedIps": {
+          "enabled": false,
+          "deploymentType": null,
+          "addresses": [],
+          "protectionMode": null
+        }
+      }
+    },
+    "webdev_project_hub": {
+      "result": {
+        "id": "prj_oe9MoTnEZofi4s85trscnkihoyP9",
+        "name": "webdev-project-hub",
+        "framework": null,
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1797294240441,
+        "updatedAt": 1797294258611,
+        "nodeVersion": "26.x",
+        "live": false,
+        "latestDeployment": {
+          "id": "dpl_Rd3ThNvUQ8ogQUM8hvfacjEHPsG4",
+          "url": "webdev-project-pn53cik26-emmy-5644.vercel.app",
+          "createdAt": 1797294924242,
+          "readyState": "READY",
+          "target": null
+        },
+        "domains": [
+          "webdev-project-hub.vercel.app",
+          "webdev-project-hub-emmy-5644.vercel.app",
+          "webdev-project-hub-git-main-emmy-5644.vercel.app"
+        ],
+        "passwordProtection": {
+          "enabled": false,
+          "deploymentType": null
+        },
+        "ssoProtection": {
+          "enabled": true,
+          "deploymentType": "all_except_custom_domains"
+        },
+        "trustedIps": {
+          "enabled": false,
+          "deploymentType": null,
+          "addresses": [],
+          "protectionMode": null
+        }
+      }
+    }
+  },
+  "deployment_history": {
+    "webdevdigital_studio": {
+      "result": {
+        "deployments": {
+          "pagination": {
+            "count": 7,
+            "prev": 1797185368784
+          },
+          "deployments": [
+            {
+              "id": "dpl_HuVgo2ga73qUBbhU36rMUdJeNdeo",
+              "name": "webdevdigital-studio",
+              "url": "webdevdigital-studio-ljk4j1o86-emmy-5644.vercel.app",
+              "created": 1797185368784,
+              "state": "READY",
+              "target": "production",
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {},
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdevdigital-studio/HuVgo2ga73qUBbhU36rMUdJeNdeo",
+              "isRollbackCandidate": true
+            },
+            {
+              "id": "dpl_7ciEtKuEKbAuAVygJ3ELnsgP4bKb",
+              "name": "webdevdigital-studio",
+              "url": "webdevdigital-studio-qqq8ooe1p-emmy-5644.vercel.app",
+              "created": 1797185029711,
+              "state": "READY",
+              "target": "production",
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {},
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdevdigital-studio/7ciEtKuEKbAuAVygJ3ELnsgP4bKb",
+              "isRollbackCandidate": true
+            },
+            {
+              "id": "dpl_8R9BKSrrB74A8iBpjhRvuCgGe3ER",
+              "name": "webdevdigital-studio",
+              "url": "webdevdigital-studio-l5qxwx67h-emmy-5644.vercel.app",
+              "created": 1797184640471,
+              "state": "READY",
+              "target": "production",
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {},
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdevdigital-studio/8R9BKSrrB74A8iBpjhRvuCgGe3ER",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_Co33qeDeqvuW1hj5J3yLSBw5cCXC",
+              "name": "webdevdigital-studio",
+              "url": "webdevdigital-studio-ivpw8fdjz-emmy-5644.vercel.app",
+              "created": 1797184590481,
+              "state": "READY",
+              "target": "production",
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {},
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdevdigital-studio/Co33qeDeqvuW1hj5J3yLSBw5cCXC",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_qRhAWpCfkWT3ZCDoD9fwVVD7cJe3",
+              "name": "webdevdigital-studio",
+              "url": "webdevdigital-studio-jizqqus95-emmy-5644.vercel.app",
+              "created": 1793634726367,
+              "state": "READY",
+              "target": "production",
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {},
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdevdigital-studio/qRhAWpCfkWT3ZCDoD9fwVVD7cJe3",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_5n9akqYYjkyYE3iR51s1yHvPhRTc",
+              "name": "webdevdigital-studio",
+              "url": "webdevdigital-studio-r8ojaimtf-emmy-5644.vercel.app",
+              "created": 1793634360115,
+              "state": "READY",
+              "target": "production",
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {},
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdevdigital-studio/5n9akqYYjkyYE3iR51s1yHvPhRTc",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_wCFLPxBf6zmRQb3yFLk4QQsG58K6",
+              "name": "webdevdigital-studio",
+              "url": "webdevdigital-studio-8styd8aly-emmy-5644.vercel.app",
+              "created": 1793633885317,
+              "state": "READY",
+              "target": "production",
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {},
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdevdigital-studio/wCFLPxBf6zmRQb3yFLk4QQsG58K6",
+              "isRollbackCandidate": false
+            }
+          ]
+        }
+      }
+    },
+    "webdev_project_hub": {
+      "result": {
+        "deployments": {
+          "pagination": {
+            "count": 17,
+            "prev": 1797294924242
+          },
+          "deployments": [
+            {
+              "id": "dpl_Rd3ThNvUQ8ogQUM8hvfacjEHPsG4",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-pn53cik26-emmy-5644.vercel.app",
+              "created": 1797294924242,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "51e4d0100b8523d73ef54b52afa1a8491b6cd2d6",
+                "githubCommitMessage": "Archive current Cloudflare Worker configuration metadata",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/Rd3ThNvUQ8ogQUM8hvfacjEHPsG4",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_Bi6e4ZMTuSkTgeqwcA7cm6fC4oEW",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-35htfowrl-emmy-5644.vercel.app",
+              "created": 1797294902689,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "02fbc689a23d1b5ab922687f99b1979a498b7bd9",
+                "githubCommitMessage": "Archive existing Telegram and Vercel reference snapshot",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/Bi6e4ZMTuSkTgeqwcA7cm6fC4oEW",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_7dqfCAxDNFR6by9txJrLucf4Vs3Q",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-nk5ywzf6r-emmy-5644.vercel.app",
+              "created": 1797294901532,
+              "state": "CANCELED",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "967c6d035a92a18cad9bc5dbd2a0b964f4f0ac92",
+                "githubCommitMessage": "Archive existing Telegram and Vercel reference snapshot",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/7dqfCAxDNFR6by9txJrLucf4Vs3Q",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_4WwtAXqG8jEWLt45eDnr52D9G1bw",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-evozdgmhf-emmy-5644.vercel.app",
+              "created": 1797294900154,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "048ed36d1b35b2bf8d20132cc1c2547fecefddf0",
+                "githubCommitMessage": "Archive existing Telegram and Vercel reference snapshot",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/4WwtAXqG8jEWLt45eDnr52D9G1bw",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_D7PRAcPDTLMPbrbHD9GuNGUEXkE3",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-cp0pwcois-emmy-5644.vercel.app",
+              "created": 1797294896239,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "744aec7cbc0fcb58bf4ef9f386965341c6a3dfd8",
+                "githubCommitMessage": "Archive existing Telegram and Vercel reference snapshot",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/D7PRAcPDTLMPbrbHD9GuNGUEXkE3",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_BWLbYhNKD9BdXvmGApkTx4w1mtmS",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-ijc7ggqc0-emmy-5644.vercel.app",
+              "created": 1797294894039,
+              "state": "CANCELED",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "e74e2b646db4743c7ab6f20ab2f2944028018279",
+                "githubCommitMessage": "Archive existing Telegram and Vercel reference snapshot",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/BWLbYhNKD9BdXvmGApkTx4w1mtmS",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_6CFwZpfjKYydi8CXSEZwLCqPmLem",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-pu7s3cwn1-emmy-5644.vercel.app",
+              "created": 1797294891915,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "ea8761518864568ad41ac4eed5634e739b092df7",
+                "githubCommitMessage": "Archive existing Telegram and Vercel reference snapshot",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/6CFwZpfjKYydi8CXSEZwLCqPmLem",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_E5wJLarEyctcniijD2h77pt8YeRk",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-g1bh8er4f-emmy-5644.vercel.app",
+              "created": 1797294890509,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "d6b45ec075187ee9f64e3579977fc0627038bcac",
+                "githubCommitMessage": "Archive existing Telegram and Vercel reference snapshot",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/E5wJLarEyctcniijD2h77pt8YeRk",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_8otnmEiZ5R4LGvuQ9uD9e5CAZfVc",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-rh92jl2dt-emmy-5644.vercel.app",
+              "created": 1797294888360,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "d557b76dd7cab5eecdf9d22bd3d3bf13a204e61b",
+                "githubCommitMessage": "Archive existing Telegram and Vercel reference snapshot",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/8otnmEiZ5R4LGvuQ9uD9e5CAZfVc",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_DVorvPybNEgMV73PRu6xsBM7ZmC9",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-h6wl04b6j-emmy-5644.vercel.app",
+              "created": 1797294874030,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "c00b332a98096428e40fe2c70f0dce39d609e5ee",
+                "githubCommitMessage": "Archive current deployed CITY COMMUNITY Worker source",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/DVorvPybNEgMV73PRu6xsBM7ZmC9",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_EYWJyMyv989yupNCRfycdcymVg75",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-31w29jw05-emmy-5644.vercel.app",
+              "created": 1797294434148,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "b6868ba85314290baf15b9d9492752db890a6e8e",
+                "githubCommitMessage": "Record business and application project inventory",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/EYWJyMyv989yupNCRfycdcymVg75",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_AC4bAcgYSGqW1GHwN4df7BPhKwrb",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-gj0yq0gt6-emmy-5644.vercel.app",
+              "created": 1797294432420,
+              "state": "CANCELED",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "9036d92964dabc881230f0b16cc6da55916abd7a",
+                "githubCommitMessage": "Catalogue existing CITY COMMUNITY visual references",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/AC4bAcgYSGqW1GHwN4df7BPhKwrb",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_79wwYXJEBzqYADJVJmvBYxkh2ipE",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-n3qehjps0-emmy-5644.vercel.app",
+              "created": 1797294430064,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "dcd5b02796d493a168343ef8758a3ace59440aab",
+                "githubCommitMessage": "Add editable CITY COMMUNITY architecture diagram",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/79wwYXJEBzqYADJVJmvBYxkh2ipE",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_HBRLuBgbaSx81aL3YFo5PyNjoKrF",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-m6oq87qhv-emmy-5644.vercel.app",
+              "created": 1797294428411,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "2bd1a0acc0e8450f4cd47ad3d0a4332291a4800a",
+                "githubCommitMessage": "Document CITY COMMUNITY preservation archive",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/HBRLuBgbaSx81aL3YFo5PyNjoKrF",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_HEupWWQQJgCJM54rAYsRyHzXi9od",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-qjfqov6vn-emmy-5644.vercel.app",
+              "created": 1797294425932,
+              "state": "READY",
+              "target": null,
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "archive/city-community-preservation-2026-12-15",
+                "githubCommitSha": "13fbafffcdfe9a904f2d2691ddbeef0a26933296",
+                "githubCommitMessage": "Archive existing CITY COMMUNITY Telegram assistant source",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/HEupWWQQJgCJM54rAYsRyHzXi9od",
+              "isRollbackCandidate": false
+            },
+            {
+              "id": "dpl_HzZ1DHpU2VzzC1mbTZFRNiM3qoi2",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-6mgvdpdeu-emmy-5644.vercel.app",
+              "created": 1797294255381,
+              "state": "READY",
+              "target": "production",
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "main",
+                "githubCommitSha": "b6f29eda0f0bc5ac1f8e75b6ec3f43251c45135a",
+                "githubCommitMessage": "Correct repository count in project directory",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/HzZ1DHpU2VzzC1mbTZFRNiM3qoi2",
+              "isRollbackCandidate": true
+            },
+            {
+              "id": "dpl_B1oS49VRJTAyLaHJocCoZ7SHyscY",
+              "name": "webdev-project-hub",
+              "url": "webdev-project-44qho094i-emmy-5644.vercel.app",
+              "created": 1797294244688,
+              "state": "READY",
+              "target": "production",
+              "creator": {
+                "uid": "2lJiFhGPYUbKkEbzBzXEoK21",
+                "username": "senduptodate-3484"
+              },
+              "meta": {
+                "githubCommitRef": "main",
+                "githubCommitSha": "13295a459239d82ee0f9b5da1e997277da2ac19c",
+                "githubCommitMessage": "Add project directory to site navigation",
+                "githubRepo": "webdev",
+                "githubOrg": "Ab2612Ab"
+              },
+              "inspectorUrl": "https://vercel.com/emmy-5644/webdev-project-hub/B1oS49VRJTAyLaHJocCoZ7SHyscY",
+              "isRollbackCandidate": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "security_note": "Environment variable values and secrets are not included in this archive."
+}
