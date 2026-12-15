@@ -1,0 +1,255 @@
+{
+  "result": {
+    "projects": [
+      {
+        "id": "prj_oe9MoTnEZofi4s85trscnkihoyP9",
+        "name": "webdev-project-hub",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1797294240441,
+        "updatedAt": 1797294258611
+      },
+      {
+        "id": "prj_ECb7AOrJsUrgyc6Fnc7t3hBiF3hZ",
+        "name": "webdevdigital-studio",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1793294199563,
+        "updatedAt": 1797185369440
+      },
+      {
+        "id": "prj_Pk2Xt9CfYVpbm9Ni8qkpA2vyDUpN",
+        "name": "creator-link-hub-client-template",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1796227927619,
+        "updatedAt": 1796227946581
+      },
+      {
+        "id": "prj_bHQU5ST5xNRZ4KA6ty66KoyHrrGL",
+        "name": "blueframe-motion-studio",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1792614664147,
+        "updatedAt": 1792677838452
+      },
+      {
+        "id": "prj_ps2SHgMSZn6DA1GZzHgRoBQvZ2r8",
+        "name": "outreach-studio-emmy-5644",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1792304001855,
+        "updatedAt": 1792305828407
+      },
+      {
+        "id": "prj_MrPVhHO8SDiIZ64kn4Dw0kOU3kNi",
+        "name": "digital-web-services-lovable",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1792258853056,
+        "updatedAt": 1792258902376
+      },
+      {
+        "id": "prj_YJ5GCRjIET5FfN8uj3BoZD99qIOG",
+        "name": "price-paws-demo",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1791990423368,
+        "updatedAt": 1791991055914
+      },
+      {
+        "id": "prj_smo0DWH4JPfciUKdXll67sL0wYj4",
+        "name": "vtuber-creator-studio",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1791849821959,
+        "updatedAt": 1791853579526
+      },
+      {
+        "id": "prj_aDz7jhvqCqJ6ZzoFbjcUSwZ1GzPx",
+        "name": "digital-web-services",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1791387300363,
+        "updatedAt": 1791848529669
+      },
+      {
+        "id": "prj_wHrYl9LA4XCoE3Cldju9blsYd5l6",
+        "name": "taiwo-s-digital-studio-qgib",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789423446747,
+        "updatedAt": 1791287909195
+      },
+      {
+        "id": "prj_RTAtr8jb3GPulyWn49rpnMbCgHnp",
+        "name": "taiwo-s-digital-studio",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789422862649,
+        "updatedAt": 1791287889248
+      },
+      {
+        "id": "prj_yZSuQZPYXO1OMR6yA334WiHPZR4r",
+        "name": "synapseui",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1790980686258,
+        "updatedAt": 1790980729754
+      },
+      {
+        "id": "prj_8S8SYIuqKExtkkfOZ8LP116pmkhp",
+        "name": "scaleflow-fullstack-engineering-demo",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1790803187379,
+        "updatedAt": 1790803212477
+      },
+      {
+        "id": "prj_HBwOP2IpKIYZCKBmssU3f20min9m",
+        "name": "cloudconnect-communications-demo",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1790800208088,
+        "updatedAt": 1790800514563
+      },
+      {
+        "id": "prj_T71NphZ6qqVsH4IhaEjZNcN83K7B",
+        "name": "webdev",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789731982469,
+        "updatedAt": 1789754282851
+      },
+      {
+        "id": "prj_JwFNNICALOpn59lv3EprW10jYtJO",
+        "name": "lunea-skin-website",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789682498195,
+        "updatedAt": 1789730893650
+      },
+      {
+        "id": "prj_eJNDDQwbDLLgVhY959wQ6PtHbvML",
+        "name": "clientgrowth-ai-hub",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789651160039,
+        "updatedAt": 1789729439971
+      },
+      {
+        "id": "prj_OJc0RQXZWmJze5Un9PvSlIQzKo3R",
+        "name": "lun-a-skin-website-y8o5",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789681427500,
+        "updatedAt": 1789720118999
+      },
+      {
+        "id": "prj_e1lsjOOSlngiPtUO03hqqNnEaODc",
+        "name": "ab2612ab-lun-a-skin-website",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789681058263,
+        "updatedAt": 1789720109774
+      },
+      {
+        "id": "prj_4pfRxe8jRE9QBqvf7WXYmdJh847Z",
+        "name": "lun-a-skin-website-uzsi",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789681187883,
+        "updatedAt": 1789720101771
+      },
+      {
+        "id": "prj_E3inQV5zgFOok38DD4D7rua6GMXZ",
+        "name": "lun-a-skin-website",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789680807147,
+        "updatedAt": 1789720093742
+      },
+      {
+        "id": "prj_yTI2cxIaFEedsZYN47K4D1kwx1E5",
+        "name": "ab2612ab-clientgrowth-ai-hub",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789664281890,
+        "updatedAt": 1789714969547
+      },
+      {
+        "id": "prj_iIGbAy6ZwZTST4iV4k4wJWOOGSLs",
+        "name": "lunea-skin-website-live",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789682016242,
+        "updatedAt": 1789682016413
+      },
+      {
+        "id": "prj_bfYLgaxETk170GhD7kb2t71eJfHd",
+        "name": "scaleflow-ai-business-platform",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789671550828,
+        "updatedAt": 1789675301837
+      },
+      {
+        "id": "prj_hU1sgngpxu3DSaZ65YanySnSk1qq",
+        "name": "voltix-electronics-store",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789648220535,
+        "updatedAt": 1789650363133
+      },
+      {
+        "id": "prj_KlfusGAUs7ixYIsUtEkPWpym9gqT",
+        "name": "aureon-automotive-5w4s",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789636072254,
+        "updatedAt": 1789636072419
+      },
+      {
+        "id": "prj_A2EU66wOel7w6WDaKy8slOUk3KGq",
+        "name": "ab2612ab-aureon-automotivee",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789635646117,
+        "updatedAt": 1789635646212
+      },
+      {
+        "id": "prj_HKUcLky0cL3thA58RxXxiMCG0b7x",
+        "name": "ab2612ab-aureon-automotive",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789635621535,
+        "updatedAt": 1789635621626
+      },
+      {
+        "id": "prj_Y865NQ28wxSN6YtfAdxgMeo6VfLw",
+        "name": "aureon-automotive",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789634179388,
+        "updatedAt": 1789634179475
+      },
+      {
+        "id": "prj_szlC8eLnic0ZGU8pcxApyC0dzG1i",
+        "name": "novaframe-studios-lkm",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789601186839,
+        "updatedAt": 1789631678501
+      },
+      {
+        "id": "prj_FHwrlHBJs8T2vCZWWVrtTzTXqqim",
+        "name": "novaframe-studios",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789599621699,
+        "updatedAt": 1789599655873
+      },
+      {
+        "id": "prj_4kNrzGBuLfrVDKJuWcIj2x8d9wpE",
+        "name": "aremu-olusoji-associates",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789569538551,
+        "updatedAt": 1789577115790
+      },
+      {
+        "id": "prj_S23cYGEKJxy6WWVhFjzhbu6GnbWL",
+        "name": "dubai-vision-2-j8u8",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789563288271,
+        "updatedAt": 1789563374599
+      },
+      {
+        "id": "prj_64NaXaV2NPmuHYXhHDOh38qwAaE4",
+        "name": "dubai-vision-2",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789562644541,
+        "updatedAt": 1789562728839
+      },
+      {
+        "id": "prj_HVxoy8CVy3u865x5RQP0lPoy2GWR",
+        "name": "taiwo-emmanuel-designn",
+        "accountId": "team_FIQsqXq1FwvmNlmv1zwwPU2f",
+        "createdAt": 1789316689826,
+        "updatedAt": 1789511099693
+      }
+    ],
+    "pagination": {
+      "count": 35,
+      "prev": 1797294258611
+    }
+  }
+}
