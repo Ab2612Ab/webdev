@@ -1,0 +1,44 @@
+{
+  "archive_note": "Saved/imported Telegram archive snapshot only; not a live export or proof of complete chat history. Telegram state was not modified.",
+  "source": "account_archive",
+  "coverage": "Saved/imported messages only; not live Telegram history. New messages require an enabled Bot API connection; Session is optional for archive reading.",
+  "partial": false,
+  "chat": {
+    "chat_id": -5595583006,
+    "name": "CITY COMMUNITY | NETWORK",
+    "first_name": null,
+    "last_name": null,
+    "username": null,
+    "type": "group",
+    "message_count": 3,
+    "first_message_at": "2026-12-14T15:27:25.000Z",
+    "last_message_at": "2026-12-14T15:27:52.000Z"
+  },
+  "count": 3,
+  "messages": [
+    {
+      "date": "2026-12-14T15:27:25.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 381478,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-14T15:27:25.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 381479,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-14T15:27:52.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 381484,
+      "pinned": false,
+      "text": ""
+    }
+  ]
+}
