@@ -1,0 +1,100 @@
+{
+  "archive_note": "Saved/imported Telegram archive snapshot only; not a live export or proof of complete chat history. Telegram state was not modified.",
+  "source": "account_archive",
+  "coverage": "Saved/imported messages only; not live Telegram history. New messages require an enabled Bot API connection; Session is optional for archive reading.",
+  "partial": false,
+  "chat": {
+    "chat_id": -1005750192089,
+    "name": "CITY COMMUNITY | OPPORTUNITIES",
+    "first_name": null,
+    "last_name": null,
+    "username": null,
+    "type": "supergroup",
+    "message_count": 10,
+    "first_message_at": "2026-12-07T12:42:22.000Z",
+    "last_message_at": "2026-12-14T18:07:35.000Z"
+  },
+  "count": 10,
+  "messages": [
+    {
+      "date": "2026-12-07T12:42:22.000Z",
+      "direction": "incoming",
+      "sender": "@GroupAnonymousBot",
+      "message_id": 1,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-07T12:43:35.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 2,
+      "pinned": false,
+      "text": "/claim_owner"
+    },
+    {
+      "date": "2026-12-07T12:43:36.000Z",
+      "direction": "incoming",
+      "sender": "@CityCommunityGlobalBot",
+      "message_id": 3,
+      "pinned": false,
+      "text": "Admin identity verified. Now open a private chat with me and send /register_private. Then create your private admin group, add me as an administrator, and send /register_admin_group there."
+    },
+    {
+      "date": "2026-12-08T15:25:03.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 4,
+      "pinned": false,
+      "text": "/claim_owner"
+    },
+    {
+      "date": "2026-12-08T15:47:55.000Z",
+      "direction": "incoming",
+      "sender": "@CityCommunityGlobalBot",
+      "message_id": 5,
+      "pinned": false,
+      "text": "Owner registration is not available through this command right now. Please contact the community administrator."
+    },
+    {
+      "date": "2026-12-08T15:54:17.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6,
+      "pinned": false,
+      "text": "What's happening here"
+    },
+    {
+      "date": "2026-12-08T17:07:52.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 7,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-08T17:08:14.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 8,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-14T18:06:33.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 9,
+      "pinned": false,
+      "text": "💼 WELCOME TO CITY COMMUNITY | OPPORTUNITIES!\n\nThis space is dedicated to sharing genuine opportunities and helping members grow.\n\nYou can share:\n\n🚀 Startup and business opportunities\n💻 Freelance projects and remote work\n🤝 Business partnerships and collaborations\n📢 Calls for professional services\n🌍 Events, grants and useful resources\n\nPosting guidelines:\n\n1. Describe the opportunity clearly.\n2. Include requirements and deadlines where relevant.\n3. Be honest about payment, fees and conditions.\n4. No scams, misleading offers or spam.\n5. Respect every member.\n\nLet's make this a place where opportunities lead to real progress.\n\nCITY COMMUNITY Connect. Collaborate. Build. 🌍"
+    },
+    {
+      "date": "2026-12-14T18:07:35.000Z",
+      "direction": "incoming",
+      "sender": "@lemma_telepath_bot",
+      "message_id": 10,
+      "pinned": false,
+      "text": "💼 WELCOME TO CITY COMMUNITY | OPPORTUNITIES!\n\nThis space is dedicated to sharing genuine opportunities and helping members grow.\n\nYou can share:\n🚀 Startup and business opportunities\n💻 Freelance projects and remote work\n🤝 Business partnerships and collaborations\n📢 Calls for professional services\n🌍 Events, grants and useful resources\n\nPosting guidelines:\n1. Describe the opportunity clearly.\n2. Include requirements and deadlines where relevant.\n3. Be honest about payment, fees and conditions.\n4. No scams, misleading offers or spam.\n5. Respect every member.\n\nLet's make this a place where opportunities lead to real progress.\n\nCITY COMMUNITY — Connect. Collaborate. Build. 🌍"
+    }
+  ]
+}
