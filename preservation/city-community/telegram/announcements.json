@@ -1,0 +1,68 @@
+{
+  "archive_note": "Saved/imported Telegram archive snapshot only; not a live export or proof of complete chat history. Telegram state was not modified.",
+  "source": "account_archive",
+  "coverage": "Saved/imported messages only; not live Telegram history. New messages require an enabled Bot API connection; Session is optional for archive reading.",
+  "partial": false,
+  "chat": {
+    "chat_id": -1005860017970,
+    "name": "CITY COMMUNITY | ANNOUNCEMENTS.",
+    "first_name": null,
+    "last_name": null,
+    "username": "@citycommunityannouncement",
+    "type": "channel",
+    "message_count": 6,
+    "first_message_at": "2026-12-14T17:27:14.000Z",
+    "last_message_at": "2026-12-14T19:09:56.000Z"
+  },
+  "count": 6,
+  "messages": [
+    {
+      "date": "2026-12-14T17:27:14.000Z",
+      "direction": "incoming",
+      "sender": "",
+      "message_id": 2,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-14T17:30:11.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 3,
+      "pinned": false,
+      "text": "🌍 Welcome to CITY COMMUNITY!\n\nA community for entrepreneurs, business owners, professionals, freelancers, startup founders, and digital creators. 🚀\n\nHere, we connect people, share valuable opportunities, encourage collaboration, and support professional growth. 🤝\n\nWhat you can expect:\n• 💼 Business and partnership opportunities\n• 🌐 Professional networking\n• 📝 Freelance and project opportunities\n• 💡 Startup and entrepreneurship insights\n• 🎨 Creative collaborations and discussions\n\nConnect. Collaborate. Build. 🏗️\n\nJoin the conversation and grow with the community! 📈"
+    },
+    {
+      "date": "2026-12-14T17:52:26.000Z",
+      "direction": "incoming",
+      "sender": "@lemma_telepath_bot",
+      "message_id": 4,
+      "pinned": true,
+      "text": "🌍 **WELCOME TO CITY COMMUNITY!**\n\n**Connect. Collaborate. Build.**\n\nWe're bringing together entrepreneurs, business owners, freelancers, startup founders, professionals and digital creators from around the world.\n\nHere, you can:\n🤝 Meet people with shared goals\n💼 Discover business and freelance opportunities\n🚀 Exchange ideas and grow your projects\n🌐 Build meaningful international connections\n\n**START HERE:**\nIntroduce yourself in the discussion group. Tell us your country, what you do and the kind of people you'd like to connect with.\n\nBe respectful, share genuine opportunities and help make this a valuable network for everyone.\n\nWelcome aboard! ❤️\n\n**CITY COMMUNITY** — Connect. Collaborate. Build."
+    },
+    {
+      "date": "2026-12-14T17:58:02.000Z",
+      "direction": "incoming",
+      "sender": "",
+      "message_id": 5,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-14T17:58:11.000Z",
+      "direction": "incoming",
+      "sender": "@lemma_telepath_bot",
+      "message_id": 6,
+      "pinned": false,
+      "text": "🌍 **WHAT ARE YOU BUILDING RIGHT NOW?**\n\nEvery meaningful connection starts with a conversation. We'd love to know the people behind CITY COMMUNITY.\n\nTell us:\n💼 What business or service do you offer?\n🚀 Are you building a startup, project or personal brand?\n🤝 What kind of people would you like to connect with?\n🌐 Which country are you joining us from?\n\nShare your introduction in the discussion below. Keep it genuine, be respectful and look out for ways to support one another.\n\nYour next meaningful connection could start here. ❤️\n\n**CITY COMMUNITY** — Connect. Collaborate. Build."
+    },
+    {
+      "date": "2026-12-14T19:09:56.000Z",
+      "direction": "incoming",
+      "sender": "@lemma_telepath_bot",
+      "message_id": 7,
+      "pinned": false,
+      "text": "🌍 CITY COMMUNITY: LET'S BUILD MEANINGFUL CONNECTIONS\n\nAre you an entrepreneur, business owner, freelancer, startup founder or creative professional?\n\nCITY COMMUNITY brings people together to exchange ideas, discover opportunities and build genuine professional relationships across borders.\n\n💼 What are you working on right now?\n🤝 What kind of people would help you grow?\n🌐 Which country are you joining us from?\n\nIntroduce yourself in our Network & Introductions discussion space. Tell us what you do and what you hope to build or achieve.\n\nGood connections can open doors. Let's make them count.\n\nCITY COMMUNITY — Connect. Collaborate. Build. 🚀"
+    }
+  ]
+}
