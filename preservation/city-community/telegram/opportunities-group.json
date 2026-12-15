@@ -1,0 +1,100 @@
+{
+  "archive_note": "Saved/imported Telegram archive snapshot only; not a live export or proof of complete chat history. Telegram state was not modified.",
+  "source": "account_archive",
+  "coverage": "Saved/imported messages only; not live Telegram history. New messages require an enabled Bot API connection; Session is optional for archive reading.",
+  "partial": false,
+  "chat": {
+    "chat_id": -5539864639,
+    "name": "CITY COMMUNITY | OPPORTUNITIES",
+    "first_name": null,
+    "last_name": null,
+    "username": null,
+    "type": "group",
+    "message_count": 10,
+    "first_message_at": "2026-12-05T08:23:30.000Z",
+    "last_message_at": "2026-12-07T12:42:22.000Z"
+  },
+  "count": 10,
+  "messages": [
+    {
+      "date": "2026-12-05T08:23:30.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 283795,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-05T14:57:22.000Z",
+      "direction": "incoming",
+      "sender": "@overtimescore",
+      "message_id": 286380,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-05T15:00:11.000Z",
+      "direction": "incoming",
+      "sender": "@overtimescore",
+      "message_id": 286392,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-07T12:02:17.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 301629,
+      "pinned": false,
+      "text": "/register_private"
+    },
+    {
+      "date": "2026-12-07T12:02:39.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 301631,
+      "pinned": false,
+      "text": "/register_private"
+    },
+    {
+      "date": "2026-12-07T12:02:48.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 301632,
+      "pinned": false,
+      "text": "/register_private"
+    },
+    {
+      "date": "2026-12-07T12:32:39.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 301903,
+      "pinned": false,
+      "text": "🚀 WELCOME TO CITY COMMUNITY | OPPORTUNITIES\n\nLooking for projects, clients, partnerships or talented people to work with?\n\nYou're in the right place!\n\nThis group is dedicated to sharing genuine opportunities and connecting people with businesses, clients and collaborators.\n\nOPPORTUNITIES YOU CAN SHARE\n\n💼 Freelance and contract projects.\n🌐 Website development and design projects.\n🎨 Graphic design, animation and creative work.\n📱 Technology and digital projects.\n🤝 Business partnerships and collaborations.\n🏢 Startup and entrepreneurial opportunities.\n📢 Recruitment for clearly defined project engagements.\n\nHOW TO POST AN OPPORTUNITY\n\nPlease use this format:\n\nOpportunity title:\nProject description:\nRequired skills:\nBudget or payment terms:\nProject duration:\nLocation or remote availability:\nApplication/contact method:\nDeadline (if applicable):\n\nCOMMUNITY GUIDELINES\n\n1. Share genuine and relevant opportunities.\n2. Clearly state whether an opportunity is paid, unpaid or voluntary.\n3. Include realistic project expectations and payment terms.\n4. Do not post fake jobs, scams or misleading offers.\n5. Avoid duplicate posts and unsolicited advertisements.\n6. Never request passwords, verification codes or sensitive financial information.\n7. Respect applicants and their privacy.\n8. Report suspicious opportunities to the administrators.\n\n🔎 OPPORTUNITY MONITORING\n\nOur community assistant helps screen posts for potentially relevant project opportunities and sends selected leads to administrators.\n\nAI detection does not mean an opportunity or client has been verified. Always review details independently before engaging.\n\nLet's connect talent with real opportunities!\n\nCITY COMMUNITY\nConnect. Collaborate. Build. 🌍"
+    },
+    {
+      "date": "2026-12-07T12:33:03.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 301906,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-07T12:41:51.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 301968,
+      "pinned": false,
+      "text": ""
+    },
+    {
+      "date": "2026-12-07T12:42:22.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 301974,
+      "pinned": false,
+      "text": ""
+    }
+  ]
+}
