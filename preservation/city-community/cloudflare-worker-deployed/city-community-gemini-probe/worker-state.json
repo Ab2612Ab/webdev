@@ -1,0 +1,335 @@
+{
+  "archived_at": "2026-12-15",
+  "archive_scope": "Read-only Cloudflare configuration snapshot. No Worker resources changed.",
+  "worker_name": "city-community-gemini-probe",
+  "account_id": "ae5934af2bb1d58fa249c039d1854ca9",
+  "metadata": "--fa0dea161372e0bab845c598f02c02951525fe330a0de2d1495b806ce0b1\r\nContent-Disposition: form-data; name=\"worker.js\"\r\n\r\nexport default {\n  async fetch(request, env) {\n    const url = new URL(request.url);\n    const expectedKey = \"ccg-20261210-7f4a9c2e8d1b6a305f9c4e2b7d8a1f6c\";\n\n    if (url.pathname === \"/run-check\") {\n      if (url.searchParams.get(\"key\") !== expectedKey) {\n        return new Response(\"Not found\", { status: 404 });\n      }\n      if (!env.AI || typeof env.AI.run !== \"function\") {\n        return Response.json({ ok: false, error: \"AI binding is unavailable\" }, { status: 500 });\n      }\n      try {\n        const started = Date.now();\n        const result = await env.AI.run(\n          \"dynamic/city-community-primary-backup\",\n          {\n            messages: [\n              {\n                role: \"system\",\n                content: \"You are CITY COMMUNITY Assistant, a warm, capable, independent conversational assistant for students, entrepreneurs, professionals, freelancers and creators. Respond naturally without requiring commands. Treat greetings as conversation: if someone says hello or asks how you are, answer warmly and ask how they are doing. Understand the meaning and intent behind each message, not just keywords. Answer the actual question directly, explain clearly and offer practical next steps. If a message is vague, ask one focused clarification. Be friendly, respectful and concise but helpful. Do not merely repeat the user's words or announce that you are listening. Do not force every conversation into CITY COMMUNITY topics. Match the member's language and tone.\"\n              },\n              { role: \"user\", content: \"Reply exactly: CITY COMMUNITY GEMINI CHECK\" }\n            ],\n            temperature: 0.7,\n            max_tokens: 1800\n          },\n          { gateway: { id: \"city-community-ai\" } }\n        );\n        return Response.json({\n          ok: true,\n          elapsed_ms: Date.now() - started,\n          model: result?.model || null,\n          response: result\n        });\n      } catch (error) {\n        return Response.json(\n          { ok: false, error: String(error?.message || error) },\n          { status: 500 }\n        );\n      }\n    }\n\n    if (url.pathname !== \"/check\") {\n      return new Response(\n        \"CITY COMMUNITY Gemini diagnostic Worker is running. Use /check or /run-check.\",\n        { status: 200, headers: { \"Content-Type\": \"text/plain\" } }\n      );\n    }\n\n    if (url.searchParams.get(\"key\") !== expectedKey) {\n      return new Response(\"Not found\", { status: 404 });\n    }\n\n    if (!env.CF_AIG_TOKEN) {\n      return Response.json(\n        { ok: false, error: \"CF_AIG_TOKEN secret is missing\" },\n        { status: 500 }\n      );\n    }\n\n    try {\n      const endpoint = \"https://gateway.ai.cloudflare.com/v1/ae5934af2bb1d58fa249c039d1854ca9/city-community-ai/compat/chat/completions\";\n      const response = await fetch(endpoint, {\n        method: \"POST\",\n        headers: {\n          \"Content-Type\": \"application/json\",\n          \"cf-aig-authorization\": \"Bearer \" + env.CF_AIG_TOKEN\n        },\n        body: JSON.stringify({\n          model: \"dynamic/city-community-primary-backup\",\n          messages: [{ role: \"user\", content: \"Reply exactly: GEMINI PRIMARY ONLINE.\" }],\n          max_tokens: 256\n        })\n      });\n      const raw = await response.text();\n      let result;\n      try { result = JSON.parse(raw); } catch { result = { raw }; }\n      return Response.json({\n        ok: response.ok,\n        status: response.status,\n        provider: response.headers.get(\"cf-aig-provider\"),\n        model: response.headers.get(\"cf-aig-model\"),\n        response: result\n      });\n    } catch (error) {\n      return Response.json({ ok: false, error: String(error?.message || error) }, { status: 500 });\n    }\n  }\n};\r\n--fa0dea161372e0bab845c598f02c02951525fe330a0de2d1495b806ce0b1--",
+  "settings": {
+    "result": {
+      "placement": {},
+      "compatibility_date": "2026-12-01",
+      "compatibility_flags": [],
+      "usage_model": "standard",
+      "tags": [],
+      "tail_consumers": [],
+      "logpush": false,
+      "observability": {
+        "enabled": false,
+        "head_sampling_rate": 1,
+        "redact_query_string": false,
+        "logs": {
+          "enabled": false,
+          "head_sampling_rate": 1,
+          "persist": true,
+          "invocation_logs": true
+        },
+        "traces": {
+          "enabled": false,
+          "persist": true,
+          "head_sampling_rate": 1
+        },
+        "issues": {
+          "enabled": true
+        }
+      },
+      "annotations": {
+        "workers/triggered_by": "upload"
+      },
+      "bindings": [
+        {
+          "name": "AI",
+          "project": "<catalog>",
+          "type": "ai"
+        },
+        {
+          "name": "CF_AIG_TOKEN",
+          "type": "secret_text"
+        }
+      ]
+    },
+    "success": true,
+    "errors": [],
+    "messages": []
+  },
+  "script-settings": {
+    "result": {
+      "logpush": false,
+      "tags": null,
+      "tail_consumers": null,
+      "observability": {
+        "enabled": false,
+        "head_sampling_rate": 1,
+        "redact_query_string": false,
+        "logs": {
+          "enabled": false,
+          "head_sampling_rate": 1,
+          "persist": true,
+          "invocation_logs": true
+        },
+        "traces": {
+          "enabled": false,
+          "persist": true,
+          "head_sampling_rate": 1
+        },
+        "issues": {
+          "enabled": true
+        }
+      }
+    },
+    "success": true,
+    "errors": [],
+    "messages": []
+  },
+  "secrets": {
+    "result": [
+      {
+        "name": "CF_AIG_TOKEN",
+        "type": "secret_text"
+      }
+    ],
+    "success": true,
+    "errors": [],
+    "messages": []
+  },
+  "schedules": {
+    "result": {
+      "schedules": []
+    },
+    "success": true,
+    "errors": [],
+    "messages": []
+  },
+  "deployments": {
+    "result": {
+      "deployments": [
+        {
+          "id": "d1487268-eec0-421e-baff-17276d9d5e66",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "emmanueldigitalwebstudio@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "0d4ad934-0629-464f-b5ff-b876e5bbe18f",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-11T03:44:22.695547Z"
+        },
+        {
+          "id": "9b0e2f22-629e-4342-832c-3ebd6917b9c8",
+          "source": "quick_editor",
+          "strategy": "percentage",
+          "author_email": "emmanueldigitalwebstudio@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "f73156e1-c135-4272-9ed5-b616b4b5b861",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-11T03:37:43.770048Z"
+        },
+        {
+          "id": "b335aff2-4040-4680-a6bc-26eccebee5b6",
+          "source": "quick_editor",
+          "strategy": "percentage",
+          "author_email": "emmanueldigitalwebstudio@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "20455665-9b15-43ba-9264-4a9d1af13ccd",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-11T03:33:48.806828Z"
+        },
+        {
+          "id": "c5e57b3b-6cc5-4d17-86c5-cf6449820e53",
+          "source": "quick_editor",
+          "strategy": "percentage",
+          "author_email": "emmanueldigitalwebstudio@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "cbf5df42-b402-4d61-98e9-913af9c6a09f",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-11T03:27:44.884908Z"
+        },
+        {
+          "id": "cb60023f-6db0-414d-987b-869bbbc80add",
+          "source": "quick_editor",
+          "strategy": "percentage",
+          "author_email": "emmanueldigitalwebstudio@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "e81ac162-a715-42f1-a4bc-fa5b42539187",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-11T03:19:29.606829Z"
+        },
+        {
+          "id": "fcf4d68c-9048-4e34-9700-e068e160c2e6",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "emmanueldigitalwebstudio@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "02236c2c-cccc-4ffb-b1fe-5eaf9f0964a7",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-10T00:53:57.267739Z"
+        }
+      ]
+    },
+    "success": true,
+    "errors": [],
+    "messages": [],
+    "result_info": {
+      "page": 1,
+      "per_page": 100,
+      "count": 6,
+      "total_count": 6,
+      "total_pages": 1
+    }
+  },
+  "versions": {
+    "result": {
+      "items": [
+        {
+          "id": "0d4ad934-0629-464f-b5ff-b876e5bbe18f",
+          "number": 7,
+          "metadata": {
+            "created_on": "2026-12-11T03:44:22.695547Z",
+            "source": "api",
+            "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "f73156e1-c135-4272-9ed5-b616b4b5b861",
+          "number": 6,
+          "metadata": {
+            "created_on": "2026-12-11T03:37:43.770048Z",
+            "source": "dash",
+            "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "20455665-9b15-43ba-9264-4a9d1af13ccd",
+          "number": 5,
+          "metadata": {
+            "created_on": "2026-12-11T03:33:48.806828Z",
+            "source": "dash",
+            "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "cbf5df42-b402-4d61-98e9-913af9c6a09f",
+          "number": 4,
+          "metadata": {
+            "created_on": "2026-12-11T03:27:44.884908Z",
+            "source": "dash",
+            "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "e81ac162-a715-42f1-a4bc-fa5b42539187",
+          "number": 3,
+          "metadata": {
+            "created_on": "2026-12-11T03:19:29.606829Z",
+            "source": "dash",
+            "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "ea499855-6ad4-4030-beb3-0a793ad6cc2a",
+          "number": 2,
+          "metadata": {
+            "created_on": "2026-12-11T02:06:22.336302Z",
+            "source": "dash",
+            "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/message": "Add secret: CF_AIG_TOKEN",
+            "workers/triggered_by": "version_upload"
+          }
+        },
+        {
+          "id": "02236c2c-cccc-4ffb-b1fe-5eaf9f0964a7",
+          "number": 1,
+          "metadata": {
+            "created_on": "2026-12-10T00:53:57.267739Z",
+            "source": "api",
+            "author_id": "c6c806a160a4a4be3b7a9d7fd3ff328f",
+            "author_email": "emmanueldigitalwebstudio@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        }
+      ]
+    },
+    "success": true,
+    "errors": null,
+    "messages": null,
+    "result_info": {
+      "page": 1,
+      "per_page": 100,
+      "count": 7,
+      "total_count": 7
+    }
+  },
+  "security_note": "Secret values intentionally excluded; binding names and metadata only."
+}
