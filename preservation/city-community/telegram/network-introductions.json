@@ -1,0 +1,52 @@
+{
+  "archive_note": "Saved/imported Telegram archive snapshot only; not a live export or proof of complete chat history. Telegram state was not modified.",
+  "source": "account_archive",
+  "coverage": "Saved/imported messages only; not live Telegram history. New messages require an enabled Bot API connection; Session is optional for archive reading.",
+  "partial": false,
+  "chat": {
+    "chat_id": -1005909251629,
+    "name": "CITY COMMUNITY | NETWORK & INTRODUCTIONS",
+    "first_name": null,
+    "last_name": null,
+    "username": null,
+    "type": "supergroup",
+    "message_count": 4,
+    "first_message_at": "2026-12-09T07:44:02.000Z",
+    "last_message_at": "2026-12-14T19:11:23.000Z"
+  },
+  "count": 4,
+  "messages": [
+    {
+      "date": "2026-12-09T07:44:02.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 3,
+      "pinned": false,
+      "text": "Hello"
+    },
+    {
+      "date": "2026-12-09T07:45:14.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 4,
+      "pinned": false,
+      "text": "Hello"
+    },
+    {
+      "date": "2026-12-14T18:01:57.000Z",
+      "direction": "incoming",
+      "sender": "@lemma_telepath_bot",
+      "message_id": 5,
+      "pinned": false,
+      "text": "🌍 WELCOME TO CITY COMMUNITY | NETWORK & INTRODUCTIONS!\n\nThis is where meaningful connections begin.\n\nPlease introduce yourself:\n1. Your name\n2. Your country\n3. Your profession or business\n4. What you are currently working on\n5. The people or opportunities you hope to connect with\n\n🤝 Connect with others, share ideas and look for ways to collaborate.\n\nLet's build a community where everyone has something valuable to contribute.\n\nCITY COMMUNITY — Connect. Collaborate. Build. 🚀"
+    },
+    {
+      "date": "2026-12-14T19:11:23.000Z",
+      "direction": "incoming",
+      "sender": "@lemma_telepath_bot",
+      "message_id": 6,
+      "pinned": false,
+      "text": "🌍 LET'S GET TO KNOW EACH OTHER!\n\nWelcome to CITY COMMUNITY.\n\nLet's make this a place where people don't just join, but build valuable relationships.\n\nIntroduce yourself using these three questions:\n\n1. What do you do?\n2. What are you currently building or working on?\n3. What kind of collaboration or connection are you looking for?\n\n🤝 Take a moment to welcome someone else and explore how you can support one another.\n\nYour next opportunity could begin with a simple introduction!\n\nCITY COMMUNITY — Connect. Collaborate. Build. 🚀"
+    }
+  ]
+}
