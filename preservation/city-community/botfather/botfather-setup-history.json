@@ -1,0 +1,793 @@
+{
+  "archive_note": "BotFather conversation export for reference. Telegram bot tokens and credential-like strings are redacted; never store secrets in GitHub.",
+  "source": "account_archive",
+  "coverage": "Saved/imported messages only; not live Telegram history. New messages require an enabled Bot API connection; Session is optional for archive reading.",
+  "partial": false,
+  "count": 112,
+  "messages": [
+    {
+      "date": "2026-12-05T08:39:57.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6464,
+      "text": "/start"
+    },
+    {
+      "date": "2026-12-05T08:39:57.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6465,
+      "text": "I can help you create and manage Telegram bots. If you're new to the Bot API, please [see the manual](https://core.telegram.org/bots).\n\nYou can control me by sending these commands:\n\n/newbot - create a new bot\n/mybots - edit your bots\n\n**Edit Bots**\n/setname - change a bot's name\n/setdescription - change bot description\n/setabouttext - change bot about info\n/setuserpic - change bot profile photo\n/setcommands - change the list of commands\n/deletebot - delete a bot\n\n**Bot Settings**\n/token - get authorization token\n/revoke - revoke bot access token\n/setinline - toggle [inline mode](https://core.telegram.org/bots/inline)\n/setinlinegeo - toggle inline [location requests](https://core.telegram.org/bots/inline#location-based-results)\n/setinlinefeedback - change [inline feedback](https://core.telegram.org/bots/inline#collecting-feedback) settings\n/setjoingroups - can your bot be added to groups?\n/setprivacy - toggle [privacy mode](https://core.telegram.org/bots/features#privacy-mode) in groups\n\n**Web Apps**\n/myapps - edit your [web apps](https://core.telegram.org/bots/webapps)\n/newapp - create a new [web app](https://core.telegram.org/bots/webapps)\n/listapps - get a list of your web apps\n/editapp - edit a web app\n/deleteapp - delete an existing web app\n\n**Games**\n/mygames - edit your [games](https://core.telegram.org/bots/games)\n/newgame - create a new [game](https://core.telegram.org/bots/games)\n/listgames - get a list of your games\n/editgame - edit a game\n/deletegame - delete an existing game"
+    },
+    {
+      "date": "2026-12-05T08:40:16.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6466,
+      "text": "/newbot"
+    },
+    {
+      "date": "2026-12-05T08:40:16.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6467,
+      "text": "Alright, a new bot. How are we going to call it? Please choose a name for your bot."
+    },
+    {
+      "date": "2026-12-05T08:40:28.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6468,
+      "text": "CITY COMMUNITY Assistant"
+    },
+    {
+      "date": "2026-12-05T08:40:28.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6469,
+      "text": "Good. Now let's choose a username for your bot. It must end in `bot`. Like this, for example: TetrisBot or tetris_bot. With Telegram Premium, it can also end in 'agent', 'ai', 'app' or 'game'."
+    },
+    {
+      "date": "2026-12-05T08:40:35.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6470,
+      "text": "CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-05T08:40:35.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6471,
+      "text": "Done! Congratulations on your new bot. You will find it at t.me/CityCommunityGlobalBot. You can now add a description, about section and profile picture for your bot, see /help for a list of commands. By the way, when you've finished creating your cool bot, ping our Bot Support if you want a better username for it. Just make sure the bot is fully operational before you do this.\n\nUse this token to access the HTTP API:\n`[REDACTED_TELEGRAM_BOT_TOKEN]`\nKeep your token **secure** and **store it safely**, it can be used by anyone to control your bot.\n\nFor a description of the Bot API, see this page: https://core.telegram.org/bots/api"
+    },
+    {
+      "date": "2026-12-05T08:44:30.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6472,
+      "text": "Welcome to CITY COMMUNITY! 🌍\n\nYour global space to connect, collaborate and build. Discover our networking community, explore business opportunities, meet founders and creators, and build meaningful professional relationships.\n\n\nstart - Welcome to CITY COMMUNITY\nabout - Learn about our community\nspaces - Explore our three spaces\nrules - Read community guidelines\nintroduce - Introduce yourself\nopportunities - Explore opportunities\nhelp - Get assistance"
+    },
+    {
+      "date": "2026-12-05T08:44:30.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6473,
+      "text": "I can help you create and manage Telegram bots. If you're new to the Bot API, please [see the manual](https://core.telegram.org/bots).\n\nYou can control me by sending these commands:\n\n/newbot - create a new bot\n/mybots - edit your bots\n\n**Edit Bots**\n/setname - change a bot's name\n/setdescription - change bot description\n/setabouttext - change bot about info\n/setuserpic - change bot profile photo\n/setcommands - change the list of commands\n/deletebot - delete a bot\n\n**Bot Settings**\n/token - get authorization token\n/revoke - revoke bot access token\n/setinline - toggle [inline mode](https://core.telegram.org/bots/inline)\n/setinlinegeo - toggle inline [location requests](https://core.telegram.org/bots/inline#location-based-results)\n/setinlinefeedback - change [inline feedback](https://core.telegram.org/bots/inline#collecting-feedback) settings\n/setjoingroups - can your bot be added to groups?\n/setprivacy - toggle [privacy mode](https://core.telegram.org/bots/features#privacy-mode) in groups\n\n**Web Apps**\n/myapps - edit your [web apps](https://core.telegram.org/bots/webapps)\n/newapp - create a new [web app](https://core.telegram.org/bots/webapps)\n/listapps - get a list of your web apps\n/editapp - edit a web app\n/deleteapp - delete an existing web app\n\n**Games**\n/mygames - edit your [games](https://core.telegram.org/bots/games)\n/newgame - create a new [game](https://core.telegram.org/bots/games)\n/listgames - get a list of your games\n/editgame - edit a game\n/deletegame - delete an existing game"
+    },
+    {
+      "date": "2026-12-05T08:47:35.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6474,
+      "text": "/setdescription"
+    },
+    {
+      "date": "2026-12-05T08:47:35.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6475,
+      "text": "Choose a bot to change description."
+    },
+    {
+      "date": "2026-12-05T08:47:58.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6476,
+      "text": "Welcome to CITY COMMUNITY! 🌍\n\nYour global space to connect, collaborate and build. Discover our networking community, explore business opportunities, meet founders and creators, and build meaningful professional relationships."
+    },
+    {
+      "date": "2026-12-05T08:47:58.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6477,
+      "text": "Invalid bot selected."
+    },
+    {
+      "date": "2026-12-05T08:48:18.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6478,
+      "text": "/setdescription"
+    },
+    {
+      "date": "2026-12-05T08:48:18.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6479,
+      "text": "Choose a bot to change description."
+    },
+    {
+      "date": "2026-12-05T08:48:20.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6480,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-05T08:48:20.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6481,
+      "text": "OK. Send me the new description for the bot. People will see this description when they open a chat with your bot, in a block titled 'What can this bot do?'."
+    },
+    {
+      "date": "2026-12-05T08:48:42.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6482,
+      "text": "Welcome to CITY COMMUNITY! 🌍\n\nYour global space to connect, collaborate and build. Discover our networking community, explore business opportunities, meet founders and creators, and build meaningful professional relationships."
+    },
+    {
+      "date": "2026-12-05T08:48:43.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6483,
+      "text": "Success! Description updated. You will be able to see the changes within a few minutes. /help"
+    },
+    {
+      "date": "2026-12-05T08:48:59.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6484,
+      "text": "/setabouttext"
+    },
+    {
+      "date": "2026-12-05T08:48:59.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6485,
+      "text": "Choose a bot to change the about section."
+    },
+    {
+      "date": "2026-12-05T08:49:01.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6486,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-05T08:49:01.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6487,
+      "text": "OK. Send me the new 'About' text. People will see this text on the bot's profile page and it will be sent together with a link to your bot when they share it with someone."
+    },
+    {
+      "date": "2026-12-05T08:49:13.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6488,
+      "text": "Connect. Collaborate. Build. 🌍 Your guide to CITY COMMUNITY, a global network for entrepreneurs, professionals, freelancers and creators."
+    },
+    {
+      "date": "2026-12-05T08:49:13.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6489,
+      "text": "Sorry, the about info you provided is invalid. It must not exceed 120 characters."
+    },
+    {
+      "date": "2026-12-05T08:51:26.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6490,
+      "text": "/setabouttext"
+    },
+    {
+      "date": "2026-12-05T08:51:26.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6491,
+      "text": "Choose a bot to change the about section."
+    },
+    {
+      "date": "2026-12-05T08:51:28.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6492,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-05T08:51:28.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6493,
+      "text": "OK. Send me the new 'About' text. People will see this text on the bot's profile page and it will be sent together with a link to your bot when they share it with someone."
+    },
+    {
+      "date": "2026-12-05T08:51:34.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6494,
+      "text": "Connect. Collaborate. Build. 🌍 Your global network for business and creativity."
+    },
+    {
+      "date": "2026-12-05T08:51:34.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6495,
+      "text": "Success! About section updated. /help"
+    },
+    {
+      "date": "2026-12-05T08:51:54.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6496,
+      "text": "/setcommands"
+    },
+    {
+      "date": "2026-12-05T08:51:54.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6497,
+      "text": "Choose a bot to change the list of commands."
+    },
+    {
+      "date": "2026-12-05T08:53:53.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6498,
+      "text": "start - Welcome to CITY COMMUNITY\nabout - Learn about our community\nspaces - Explore our three spaces\nrules - Read community guidelines\nintroduce - Introduce yourself\nopportunities - Explore opportunities\nhelp - Get assistance"
+    },
+    {
+      "date": "2026-12-05T08:53:54.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6499,
+      "text": "Invalid bot selected."
+    },
+    {
+      "date": "2026-12-05T08:54:44.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6500,
+      "text": "/setcommands"
+    },
+    {
+      "date": "2026-12-05T08:54:44.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6501,
+      "text": "Choose a bot to change the list of commands."
+    },
+    {
+      "date": "2026-12-05T08:55:01.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6502,
+      "text": "/start"
+    },
+    {
+      "date": "2026-12-05T08:55:01.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6503,
+      "text": "I can help you create and manage Telegram bots. If you're new to the Bot API, please [see the manual](https://core.telegram.org/bots).\n\nYou can control me by sending these commands:\n\n/newbot - create a new bot\n/mybots - edit your bots\n\n**Edit Bots**\n/setname - change a bot's name\n/setdescription - change bot description\n/setabouttext - change bot about info\n/setuserpic - change bot profile photo\n/setcommands - change the list of commands\n/deletebot - delete a bot\n\n**Bot Settings**\n/token - get authorization token\n/revoke - revoke bot access token\n/setinline - toggle [inline mode](https://core.telegram.org/bots/inline)\n/setinlinegeo - toggle inline [location requests](https://core.telegram.org/bots/inline#location-based-results)\n/setinlinefeedback - change [inline feedback](https://core.telegram.org/bots/inline#collecting-feedback) settings\n/setjoingroups - can your bot be added to groups?\n/setprivacy - toggle [privacy mode](https://core.telegram.org/bots/features#privacy-mode) in groups\n\n**Web Apps**\n/myapps - edit your [web apps](https://core.telegram.org/bots/webapps)\n/newapp - create a new [web app](https://core.telegram.org/bots/webapps)\n/listapps - get a list of your web apps\n/editapp - edit a web app\n/deleteapp - delete an existing web app\n\n**Games**\n/mygames - edit your [games](https://core.telegram.org/bots/games)\n/newgame - create a new [game](https://core.telegram.org/bots/games)\n/listgames - get a list of your games\n/editgame - edit a game\n/deletegame - delete an existing game"
+    },
+    {
+      "date": "2026-12-05T08:57:15.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6504,
+      "text": "/setcommands"
+    },
+    {
+      "date": "2026-12-05T08:57:15.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6505,
+      "text": "Choose a bot to change the list of commands."
+    },
+    {
+      "date": "2026-12-05T08:57:17.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6506,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-05T08:57:18.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6507,
+      "text": "OK. Send me a list of commands for your bot. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nSend /empty to keep the list empty."
+    },
+    {
+      "date": "2026-12-05T08:57:26.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6508,
+      "text": "start - Welcome to CITY COMMUNITY\nabout - Learn about our community\nspaces - Explore our three spaces\nrules - Read community guidelines\nintroduce - Introduce yourself\nopportunities - Explore opportunities\nhelp - Get assistance"
+    },
+    {
+      "date": "2026-12-05T08:57:26.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6509,
+      "text": "Success! Command list updated. /help"
+    },
+    {
+      "date": "2026-12-05T09:02:08.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6510,
+      "text": "/start"
+    },
+    {
+      "date": "2026-12-05T09:02:08.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6511,
+      "text": "I can help you create and manage Telegram bots. If you're new to the Bot API, please [see the manual](https://core.telegram.org/bots).\n\nYou can control me by sending these commands:\n\n/newbot - create a new bot\n/mybots - edit your bots\n\n**Edit Bots**\n/setname - change a bot's name\n/setdescription - change bot description\n/setabouttext - change bot about info\n/setuserpic - change bot profile photo\n/setcommands - change the list of commands\n/deletebot - delete a bot\n\n**Bot Settings**\n/token - get authorization token\n/revoke - revoke bot access token\n/setinline - toggle [inline mode](https://core.telegram.org/bots/inline)\n/setinlinegeo - toggle inline [location requests](https://core.telegram.org/bots/inline#location-based-results)\n/setinlinefeedback - change [inline feedback](https://core.telegram.org/bots/inline#collecting-feedback) settings\n/setjoingroups - can your bot be added to groups?\n/setprivacy - toggle [privacy mode](https://core.telegram.org/bots/features#privacy-mode) in groups\n\n**Web Apps**\n/myapps - edit your [web apps](https://core.telegram.org/bots/webapps)\n/newapp - create a new [web app](https://core.telegram.org/bots/webapps)\n/listapps - get a list of your web apps\n/editapp - edit a web app\n/deleteapp - delete an existing web app\n\n**Games**\n/mygames - edit your [games](https://core.telegram.org/bots/games)\n/newgame - create a new [game](https://core.telegram.org/bots/games)\n/listgames - get a list of your games\n/editgame - edit a game\n/deletegame - delete an existing game"
+    },
+    {
+      "date": "2026-12-07T08:41:59.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6529,
+      "text": "/token"
+    },
+    {
+      "date": "2026-12-07T08:42:00.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6530,
+      "text": "Choose a bot to get Bot API access token."
+    },
+    {
+      "date": "2026-12-07T08:53:54.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6531,
+      "text": "/token"
+    },
+    {
+      "date": "2026-12-07T08:53:54.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6532,
+      "text": "Choose a bot to get Bot API access token."
+    },
+    {
+      "date": "2026-12-07T08:53:56.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6533,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-07T08:53:56.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6534,
+      "text": "You can use this token to access HTTP API:\n`[REDACTED_TELEGRAM_BOT_TOKEN]`\n\nFor a description of the Bot API, see this page: https://core.telegram.org/bots/api"
+    },
+    {
+      "date": "2026-12-07T08:54:47.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6535,
+      "text": "/revoke"
+    },
+    {
+      "date": "2026-12-07T08:54:48.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6536,
+      "text": "Choose a bot to generate a new token. Warning: your old token will stop working."
+    },
+    {
+      "date": "2026-12-07T08:55:48.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6537,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-07T08:55:48.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6538,
+      "text": "Your token was replaced with a new one. You can use this token to access HTTP API:\n[REDACTED_TELEGRAM_BOT_TOKEN]"
+    },
+    {
+      "date": "2026-12-07T11:52:42.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6571,
+      "text": "/start"
+    },
+    {
+      "date": "2026-12-07T11:52:42.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6572,
+      "text": "OK. Send me a list of commands for your bot. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nSend /empty to keep the list empty."
+    },
+    {
+      "date": "2026-12-08T16:40:16.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6818,
+      "text": "/setcommands"
+    },
+    {
+      "date": "2026-12-08T16:40:16.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6819,
+      "text": "Choose a bot to change the list of commands."
+    },
+    {
+      "date": "2026-12-08T16:40:21.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6820,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-08T16:40:21.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6821,
+      "text": "OK. Send me a list of commands for your bot. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nSend /empty to keep the list empty."
+    },
+    {
+      "date": "2026-12-08T16:40:43.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6822,
+      "text": "start - Start CITY COMMUNITY Assistant\nabout - Learn about CITY COMMUNITY\nspaces - Explore community spaces\nrules - View community guidelines\nintroduce - Introduce yourself to the community\nopportunities - Explore available opportunities\nhelp - Get assistance and instructions\nupload - Upload audio or video for AI analysis"
+    },
+    {
+      "date": "2026-12-08T16:40:43.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6823,
+      "text": "Success! Command list updated. /help"
+    },
+    {
+      "date": "2026-12-08T16:41:02.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6824,
+      "text": "/setcommands"
+    },
+    {
+      "date": "2026-12-08T16:41:02.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6825,
+      "text": "Choose a bot to change the list of commands."
+    },
+    {
+      "date": "2026-12-08T16:41:04.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6826,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-08T16:41:04.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6827,
+      "text": "OK. Send me a list of commands for your bot. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nSend /empty to keep the list empty."
+    },
+    {
+      "date": "2026-12-08T16:41:36.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6828,
+      "text": "chat - Start a conversation with your AI assistant\nresearch - Research a topic or question\nexplain - Explain a topic in simple language\nsummarize - Summarize text or documents\ntranslate - Translate text into another language\nwrite - Help draft messages and documents\nideas - Generate ideas and suggestions\nanalyze - Analyze information and content\n\n\nremember - Save useful information for later\nrecall - Retrieve saved information\nnote - Create a personal note\nnotes - View saved notes\nremind - Create a reminder\ntasks - Manage your tasks\nstatus - Check assistant status\nreset - Reset the current conversation\n\n\n\nvideo - Understand an uploaded video\naudio - Understand an audio recording\nimage - Analyze an uploaded image\nlearn - Learn about a subject\nquiz - Generate practice questions\n```"
+    },
+    {
+      "date": "2026-12-08T16:41:36.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6829,
+      "text": "Sorry, the list of commands is invalid. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nYou can also send /empty to clear the list or keep it empty."
+    },
+    {
+      "date": "2026-12-08T16:42:00.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6830,
+      "text": "/setcommands"
+    },
+    {
+      "date": "2026-12-08T16:42:00.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6831,
+      "text": "Choose a bot to change the list of commands."
+    },
+    {
+      "date": "2026-12-08T16:42:03.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6832,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-08T16:42:03.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6833,
+      "text": "OK. Send me a list of commands for your bot. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nSend /empty to keep the list empty."
+    },
+    {
+      "date": "2026-12-08T16:42:10.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6834,
+      "text": "chat - Start a conversation with your AI assistant\nresearch - Research a topic or question\nexplain - Explain a topic in simple language\nsummarize - Summarize text or documents\ntranslate - Translate text into another language\nwrite - Help draft messages and documents\nideas - Generate ideas and suggestions\nanalyze - Analyze information and content"
+    },
+    {
+      "date": "2026-12-08T16:42:10.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6835,
+      "text": "Success! Command list updated. /help"
+    },
+    {
+      "date": "2026-12-08T16:42:27.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6836,
+      "text": "/setcommands"
+    },
+    {
+      "date": "2026-12-08T16:42:27.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6837,
+      "text": "Choose a bot to change the list of commands."
+    },
+    {
+      "date": "2026-12-08T16:42:29.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6838,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-08T16:42:29.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6839,
+      "text": "OK. Send me a list of commands for your bot. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nSend /empty to keep the list empty."
+    },
+    {
+      "date": "2026-12-08T16:42:41.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6840,
+      "text": "remember - Save useful information for later\nrecall - Retrieve saved information\nnote - Create a personal note\nnotes - View saved notes\nremind - Create a reminder\ntasks - Manage your tasks\nstatus - Check assistant status\nreset - Reset the current conversation"
+    },
+    {
+      "date": "2026-12-08T16:42:41.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6841,
+      "text": "Success! Command list updated. /help"
+    },
+    {
+      "date": "2026-12-08T16:42:54.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6842,
+      "text": "/setcommands"
+    },
+    {
+      "date": "2026-12-08T16:42:54.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6843,
+      "text": "Choose a bot to change the list of commands."
+    },
+    {
+      "date": "2026-12-08T16:42:59.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6844,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-08T16:42:59.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6845,
+      "text": "OK. Send me a list of commands for your bot. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nSend /empty to keep the list empty."
+    },
+    {
+      "date": "2026-12-08T16:43:10.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6846,
+      "text": "video - Understand an uploaded video\naudio - Understand an audio recording\nimage - Analyze an uploaded image\nlearn - Learn about a subject\nquiz - Generate practice questions\n```"
+    },
+    {
+      "date": "2026-12-08T16:43:10.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6847,
+      "text": "Sorry, the list of commands is invalid. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nYou can also send /empty to clear the list or keep it empty."
+    },
+    {
+      "date": "2026-12-08T16:49:12.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6848,
+      "text": "/setcommands"
+    },
+    {
+      "date": "2026-12-08T16:49:12.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6849,
+      "text": "Choose a bot to change the list of commands."
+    },
+    {
+      "date": "2026-12-08T16:49:15.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6850,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-08T16:49:15.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6851,
+      "text": "OK. Send me a list of commands for your bot. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nSend /empty to keep the list empty."
+    },
+    {
+      "date": "2026-12-08T16:49:23.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6852,
+      "text": "chat - Talk naturally with your assistant\nresearch - Research any topic\nexplain - Explain difficult topics\nsummarize - Summarize information\ntranslate - Translate text\nwrite - Draft messages and documents\nideas - Generate ideas\nanalyze - Analyze information\nremember - Save personal information\nrecall - Retrieve saved information\nnote - Save a personal note\nnotes - View personal notes\nremind - Set a reminder\ntasks - Manage personal tasks\nstatus - Check assistant status"
+    },
+    {
+      "date": "2026-12-08T16:49:23.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6853,
+      "text": "Success! Command list updated. /help"
+    },
+    {
+      "date": "2026-12-08T16:52:03.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6854,
+      "text": "/setcommands"
+    },
+    {
+      "date": "2026-12-08T16:52:03.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6855,
+      "text": "Choose a bot to change the list of commands."
+    },
+    {
+      "date": "2026-12-08T16:52:05.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6856,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-08T16:52:06.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6857,
+      "text": "OK. Send me a list of commands for your bot. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nSend /empty to keep the list empty."
+    },
+    {
+      "date": "2026-12-08T16:52:12.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6858,
+      "text": "start - Start CITY COMMUNITY Assistant\nabout - Learn about CITY COMMUNITY\nspaces - Explore community spaces\nrules - View community guidelines\nintroduce - Introduce yourself to the community\nopportunities - Explore opportunities\nhelp - Get help and instructions\nupload - Upload audio or video for AI analysis\nchat - Chat with your personal AI assistant\nresearch - Research any topic\nexplain - Get clear explanations\nsummarize - Summarize information\ntranslate - Translate text\nwrite - Draft messages and documents\nideas - Generate ideas\nanalyze - Analyze information\nremember - Save personal information\nrecall - Retrieve saved information\nnote - Save a personal note\nnotes - View saved notes\nremind - Set a reminder\ntasks - Manage personal tasks\nstatus - Check assistant status"
+    },
+    {
+      "date": "2026-12-08T16:52:12.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6859,
+      "text": "Success! Command list updated. /help"
+    },
+    {
+      "date": "2026-12-14T15:22:38.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 6977,
+      "text": "/start"
+    },
+    {
+      "date": "2026-12-14T15:22:38.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 6978,
+      "text": "Here it is: CITY COMMUNITY Assistant @CityCommunityGlobalBot.\nWhat do you want to do with the bot?"
+    },
+    {
+      "date": "2026-12-14T21:53:16.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 7008,
+      "text": "/setcommands"
+    },
+    {
+      "date": "2026-12-14T21:53:16.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 7009,
+      "text": "Choose a bot to change the list of commands."
+    },
+    {
+      "date": "2026-12-14T21:53:20.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 7010,
+      "text": "@CityCommunityGlobalBot"
+    },
+    {
+      "date": "2026-12-14T21:53:20.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 7011,
+      "text": "OK. Send me a list of commands for your bot. Please use this format:\n\ncommand1 - Description\ncommand2 - Another description\n\nSend /empty to keep the list empty."
+    },
+    {
+      "date": "2026-12-14T21:53:25.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 7012,
+      "text": "start - Open CITY COMMUNITY Assistant\nabout - Learn about CITY COMMUNITY\nspaces - Explore our community spaces\nintroduce - Introduce yourself\npartners - Partnership enquiries\nfindadmins - Discover public community contacts\nsubscribe - Manage your updates\nopportunities - Explore opportunities\nhelp - Get assistance"
+    },
+    {
+      "date": "2026-12-14T21:53:25.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 7013,
+      "text": "Success! Command list updated. /help"
+    },
+    {
+      "date": "2026-12-14T22:12:13.000Z",
+      "direction": "outgoing",
+      "sender": "@Emmanuel261226",
+      "message_id": 7023,
+      "text": "/partners"
+    },
+    {
+      "date": "2026-12-14T22:12:13.000Z",
+      "direction": "incoming",
+      "sender": "@BotFather",
+      "message_id": 7024,
+      "text": "Unrecognized command. Say what?"
+    }
+  ]
+}
