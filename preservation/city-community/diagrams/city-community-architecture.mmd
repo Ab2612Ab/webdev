@@ -1,0 +1,21 @@
+flowchart TD
+  A["CITY COMMUNITY Global Network"] --> B["Announcements Channel"]
+  A --> C["Main Network Group"]
+  A --> D["Opportunities Group"]
+  A --> E["City Community Management / Admin Desk"]
+  E --> F["Community administration"]
+  E --> G["Member support and moderation"]
+  E --> H["Partnership and opportunity oversight"]
+  I["City Global Bots"] --> J["@CityCommunityGlobalBot"]
+  J --> K["Telegram Bot API"]
+  J --> L["Cloudflare Worker"]
+  L --> M["Gemini AI integration"]
+  L --> N["Cloudflare KV / durable state"]
+  L --> O["Gmail alert integration"]
+  L --> P["Google Places verification"]
+  L --> B
+  L --> C
+  L --> D
+  Q["CITY COMMUNITY System"] --> A
+  Q --> E
+  Q --> I
