@@ -1,0 +1,114 @@
+{
+  "archived_at": "2026-12-15",
+  "note": "This file records exact existing Library design assets and file references. The originals remain in ChatGPT Library; they have not been altered or regenerated. Binary copies are not yet committed to GitHub.",
+  "city_community": [
+    {
+      "name": "City Community Global Network.png",
+      "file_id": "file_00000000b83c8212b7bb58b428db8e18",
+      "size_bytes": 2188545
+    },
+    {
+      "name": "City Community Neon Network.png",
+      "file_id": "file_0000000027448212b37a93463a4def5d",
+      "size_bytes": 2107925
+    },
+    {
+      "name": "Neon City Community Network Emblem.png",
+      "file_id": "file_00000000caa0821299672d4813bcc549",
+      "size_bytes": 1975570
+    },
+    {
+      "name": "City Community Announcements Emblem.png",
+      "file_id": "file_0000000039f8821285fa21704e0e78cc",
+      "size_bytes": 1696593
+    },
+    {
+      "name": "City Community Announcements Badge.png",
+      "file_id": "file_000000009de0821289f77873cb5dcb73",
+      "size_bytes": 1904261
+    },
+    {
+      "name": "City Community Global Launch Guide.png",
+      "file_id": "file_0000000016588212941ea4731894fd59",
+      "size_bytes": 2112238
+    },
+    {
+      "name": "City Community Setup Guide.png",
+      "file_id": "file_00000000f9e082128d6d2bc4554670a0",
+      "size_bytes": 2035704
+    },
+    {
+      "name": "City Community Admin Desk.png",
+      "file_id": "file_00000000211481f4967c205adb35c8f9",
+      "size_bytes": 2191317
+    },
+    {
+      "name": "City Community Admin Desk(1).png",
+      "file_id": "file_00000000b0908246a213c6db7893d40e",
+      "size_bytes": 2288727
+    },
+    {
+      "name": "City Community: Connect, Collaborate, Build.png",
+      "file_id": "file_00000000ea78821293cb49f705bda0a6",
+      "size_bytes": 2092367
+    },
+    {
+      "name": "City Community: Connect, Collaborate, Build(1).png",
+      "file_id": "file_0000000018888212b7977f303d5b7c7c",
+      "size_bytes": 2086037
+    }
+  ],
+  "webdev_creative_studio": [
+    {
+      "name": "Webdev Creative Studio Banner.png",
+      "file_id": "file_0000000016588210bdac2fdb329cc015",
+      "size_bytes": 1896490
+    },
+    {
+      "name": "WebdevDigital Studio Creative Portrait.png",
+      "file_id": "file_00000000403081f4b640c7cd516f06d3",
+      "size_bytes": 1993198
+    },
+    {
+      "name": "WebdevDigital Studio Brand Showcase.png",
+      "file_id": "file_00000000580082109ae72b58fb55c3a7",
+      "size_bytes": 1764116
+    },
+    {
+      "name": "Webdev Digital Studio Branding Mockup.png",
+      "file_id": "file_00000000a0788210956fe43924db66c5",
+      "size_bytes": 1767731
+    },
+    {
+      "name": "WebdevDigital Studio Brand Banner(2).png",
+      "file_id": "file_00000000b740821084fbba354e11ca13",
+      "size_bytes": 1742908
+    },
+    {
+      "name": "Webdev Creative Studio Branding.png",
+      "file_id": "file_00000000fbb881f4a5335d602ed7966e",
+      "size_bytes": 1698253
+    },
+    {
+      "name": "Webdev Creative Studio Branding(1).png",
+      "file_id": "file_00000000f93c8210989c28cdf5377080",
+      "size_bytes": 1663046
+    },
+    {
+      "name": "WebDev Creative Studio Brand Board.png",
+      "file_id": "file_0000000000f081f4a51aef4c0a63b8af",
+      "size_bytes": 2212610
+    },
+    {
+      "name": "webdev_creative_studio_facebook_cover.jpg",
+      "file_id": "file_00000000f85481f4b45ca0d281a15488",
+      "size_bytes": 271427
+    },
+    {
+      "name": "webdev_creative_studio_facebook_profile.jpg",
+      "file_id": "file_00000000fe3082109aba6f7144628234",
+      "size_bytes": 283765
+    }
+  ],
+  "figma_status": "No exact Figma file URL or file key was found in the available project records. No Figma design file was exported or modified."
+}
